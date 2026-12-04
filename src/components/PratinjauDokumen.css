@@ -1,0 +1,217 @@
+/* KONTROL ZOOM LAPORAN TAHUNAN DAN TRIWULAN */
+
+.dokumen-zoom-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 12px 24px;
+  border-bottom: 1px solid #dfe6ef;
+  background: #fff;
+}
+
+.dokumen-zoom-label {
+  color: #52627e;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.dokumen-zoom-controls {
+  display: inline-flex;
+  align-items: center;
+  overflow: hidden;
+  border: 1px solid #d5deeb;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.dokumen-zoom-step {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 38px;
+  height: 36px;
+  padding: 0;
+  border: 0;
+  color: #284585;
+  background: #fff;
+  font: inherit;
+  font-size: 23px;
+  line-height: 1;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.dokumen-zoom-step:hover:not(:disabled) {
+  background: #edf3ff;
+}
+
+.dokumen-zoom-step:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.dokumen-zoom-value {
+  display: grid;
+  place-items: center;
+  min-width: 70px;
+  height: 36px;
+  padding: 0 10px;
+  border-right: 1px solid #d5deeb;
+  border-left: 1px solid #d5deeb;
+  color: #284585;
+  background: #f8faff;
+  font-size: 13px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.dokumen-zoom-reset {
+  min-height: 36px;
+  padding: 7px 13px;
+  border: 1px solid #d5deeb;
+  border-radius: 8px;
+  color: #284585;
+  background: #fff;
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.dokumen-zoom-reset:hover:not(:disabled) {
+  background: #edf3ff;
+}
+
+.dokumen-zoom-reset:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+/* TINGGI TETAP MENGIKUTI DOKUMEN SEPERTI SEBELUMNYA */
+
+.tahunan-preview-paper.dokumen-zoom-paper,
+.triwulan-preview-paper.dokumen-zoom-paper {
+  display: block;
+  height: auto;
+  max-height: none;
+  overflow: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #91a3bf #e9edf3;
+}
+
+/* MENGIZINKAN GAMBAR MELEBIHI LEBAR AREA SAAT ZOOM */
+
+.tahunan-page-image.dokumen-zoom-image,
+.triwulan-page-image.dokumen-zoom-image {
+  max-width: none;
+  height: auto;
+  margin: 0 auto;
+}
+
+/* SCROLLBAR */
+
+.dokumen-zoom-paper::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+.dokumen-zoom-paper::-webkit-scrollbar-track {
+  background: #e9edf3;
+}
+
+.dokumen-zoom-paper::-webkit-scrollbar-thumb {
+  border: 2px solid #e9edf3;
+  border-radius: 10px;
+  background: #91a3bf;
+}
+
+.dokumen-zoom-paper::-webkit-scrollbar-thumb:hover {
+  background: #6d85a8;
+}
+
+/* STATUS GAMBAR */
+
+.dokumen-zoom-paper .dokumen-zoom-notice {
+  margin: 0;
+  padding: 40px 20px;
+  color: #52627e;
+  font-size: 14px;
+  line-height: 1.7;
+  text-align: center;
+}
+
+.dokumen-zoom-error {
+  padding: 28px 20px;
+  text-align: center;
+}
+
+.dokumen-zoom-error p {
+  margin: 0;
+  color: #9b3434;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.dokumen-zoom-error button {
+  margin-top: 14px;
+  padding: 8px 14px;
+  border: 1px solid #d5deeb;
+  border-radius: 7px;
+  color: #284585;
+  background: #fff;
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.dokumen-zoom-error button:hover {
+  background: #edf3ff;
+}
+
+/* FOKUS */
+
+.dokumen-zoom-step:focus-visible,
+.dokumen-zoom-reset:focus-visible,
+.dokumen-zoom-error button:focus-visible,
+.dokumen-zoom-paper:focus-visible {
+  outline: 3px solid #8fc640;
+  outline-offset: -3px;
+}
+
+/* HANDPHONE */
+
+@media (max-width: 575px) {
+  .dokumen-zoom-toolbar {
+    gap: 10px;
+    padding: 12px;
+  }
+
+  .dokumen-zoom-label {
+    flex-basis: 100%;
+    text-align: center;
+  }
+
+  .dokumen-zoom-step {
+    width: 40px;
+    height: 38px;
+  }
+
+  .dokumen-zoom-value {
+    height: 38px;
+  }
+
+  .dokumen-zoom-reset {
+    min-height: 38px;
+  }
+}
+
+/* PENGURANGAN ANIMASI */
+
+@media (prefers-reduced-motion: reduce) {
+  .dokumen-zoom-step,
+  .dokumen-zoom-reset {
+    transition: none;
+  }
+}

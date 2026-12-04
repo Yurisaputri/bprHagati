@@ -1,0 +1,118 @@
+/* HALAMAN LAPORAN GCG */
+.gcg-page {
+  width: 100%;
+  min-height: 650px;
+  padding: 22px 5.6% 80px;
+  background: transparent;
+  color: #111;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Judul dan garis hijau */
+.gcg-page .gcg-title {
+  margin: 0 0 24px;
+  padding-bottom: 12px;
+  border-bottom: 4px solid #87bd3f;
+  color: #173c87;
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+/* Keterangan */
+.gcg-page .gcg-description {
+  margin: 17px 0 78px;
+  color: #111;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.7;
+  text-align: center;
+}
+
+/* Pilihan periode dan tombol */
+.gcg-page .gcg-filter {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+}
+
+.gcg-page .gcg-filter label {
+  font-size: 17px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.gcg-page .gcg-filter select {
+  width: 230px;
+  max-width: 100%;
+  height: 39px;
+  padding: 5px 12px;
+  border: 1.5px solid #222;
+  border-radius: 0;
+  background: #fff;
+  color: #111;
+  font: inherit;
+  font-size: 17px;
+}
+
+.gcg-page .gcg-button {
+  padding: 6px 12px;
+  border: 1.5px solid #222;
+  border-radius: 12px;
+  background: #8dc449;
+  color: #fff;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.gcg-page .gcg-button:hover {
+  background: #70a62e;
+}
+
+/* Hasil pencarian */
+.gcg-page .gcg-hasil {
+  margin-top: 30px;
+  font-size: 15px;
+  line-height: 1.7;
+  text-align: center;
+}
+
+.gcg-page .gcg-download {
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 8px;
+  background: #106b42;
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.gcg-page .gcg-download:hover {
+  background: #0b5031;
+}
+
+/* Layar kecil */
+@media (max-width: 768px) {
+  .gcg-page .gcg-filter {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .gcg-page .gcg-description {
+    margin-bottom: 45px;
+    font-size: 15px;
+  }
+}
+
+/* Ponsel */
+@media (max-width: 575.98px) {
+  .gcg-page {
+    padding: 24px 5% 45px;
+  }
+
+  .gcg-page .gcg-title {
+    font-size: 22px;
+  }
+}

@@ -1,0 +1,116 @@
+/* TOMBOL LOGIN PADA NAVBAR HAGATI */
+
+.hagati-header-login .nav-login-item {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.hagati-header-login .nav-login-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-width: 104px;
+  min-height: 42px;
+  padding: 10px 18px;
+  border: 1px solid #284585;
+  border-radius: 12px;
+  color: #fff;
+  background: #284585;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.4;
+  text-decoration: none;
+  white-space: nowrap;
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.hagati-header-login .nav-login-button svg {
+  flex-shrink: 0;
+}
+
+.hagati-header-login .nav-login-button:hover,
+.hagati-header-login .nav-login-button.is-active {
+  border-color: #1d3467;
+  color: #fff;
+  background: #1d3467;
+  text-decoration: none;
+}
+
+.hagati-header-login .nav-login-button:hover {
+  box-shadow: 0 5px 12px rgb(40 69 133 / 16%);
+}
+
+.hagati-header-login .nav-login-button:focus-visible {
+  outline: 3px solid #8fc640;
+  outline-offset: 4px;
+}
+
+/* DESKTOP: SEDIAKAN RUANG UNTUK TOMBOL LOGIN */
+
+@media (min-width: 1200px) {
+  .hagati-header-login .navbar .navbar-nav {
+    gap: clamp(14px, 1.4vw, 26px);
+    margin-right: 0;
+  }
+}
+
+/* DESKTOP DENGAN LEBAR TERBATAS */
+
+@media (min-width: 1200px) and (max-width: 1399.98px) {
+  .hagati-header-login .nav-container {
+    gap: 18px;
+    padding-right: 4%;
+    padding-left: 4%;
+  }
+
+  .hagati-header-login .brand-logo {
+    width: 190px;
+  }
+}
+
+/* LAPTOP KECIL */
+
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .hagati-header-login .navbar .navbar-nav {
+    gap: 12px;
+    margin-right: 0;
+  }
+
+  .hagati-header-login .nav-login-button {
+    gap: 7px;
+    min-width: 90px;
+    min-height: 40px;
+    padding: 9px 13px;
+    font-size: 12px;
+  }
+}
+
+/* TABLET DAN HP */
+
+@media (max-width: 991.98px) {
+  .hagati-header-login .nav-login-item {
+    width: 100%;
+    margin-top: 14px;
+    padding-top: 14px;
+    border-top: 1px solid #e5eaf1;
+  }
+
+  .hagati-header-login .nav-login-button {
+    width: 100%;
+    min-height: 44px;
+  }
+}
+
+/* PENGURANGAN ANIMASI */
+
+@media (prefers-reduced-motion: reduce) {
+  .hagati-header-login .nav-login-button {
+    transition: none;
+  }
+}

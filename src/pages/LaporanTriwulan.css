@@ -1,0 +1,565 @@
+/* HALAMAN LAPORAN KEUANGAN TRIWULAN */
+
+.triwulan-page {
+  width: 100%;
+  min-height: 65vh;
+  padding: 28px 5.6% 90px;
+  color: #111;
+  background: transparent;
+  font-family: "Poppins", sans-serif;
+}
+
+.triwulan-page,
+.triwulan-page * {
+  box-sizing: border-box;
+}
+
+.triwulan-page .triwulan-title {
+  margin: 0;
+  padding-bottom: 14px;
+  border-bottom: 4px solid #8fc640;
+  color: #284585;
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.triwulan-page .triwulan-description {
+  max-width: 850px;
+  margin: 28px auto 0;
+  color: #333;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.7;
+  text-align: center;
+}
+
+/* FILTER PERIODE */
+
+.triwulan-filter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  margin: 34px auto 0;
+}
+
+.triwulan-filter label {
+  color: #284585;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.triwulan-filter select {
+  width: 190px;
+  max-width: 100%;
+  height: 46px;
+  padding: 8px 14px;
+  border: 1px solid #b9c5d8;
+  border-radius: 9px;
+  color: #222;
+  background: #fff;
+  font: inherit;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.triwulan-filter select:focus-visible {
+  outline: 3px solid rgb(40 69 133 / 20%);
+  outline-offset: 2px;
+  border-color: #284585;
+}
+
+.triwulan-search-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  padding: 10px 20px;
+  border: 0;
+  border-radius: 9px;
+  color: #fff;
+  background: #106b42;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.triwulan-search-button:hover:not(:disabled) {
+  background: #0b5735;
+  box-shadow: 0 5px 12px rgb(16 107 66 / 15%);
+}
+
+.triwulan-search-button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+/* HASIL PENCARIAN */
+
+.triwulan-result {
+  width: 100%;
+  max-width: 960px;
+  margin: 32px auto 0;
+}
+
+/* KARTU DOKUMEN */
+
+.triwulan-document {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  padding: 26px;
+  border: 1px solid #dfe6ef;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgb(40 69 133 / 7%);
+}
+
+.triwulan-document-icon {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  gap: 5px;
+  width: 76px;
+  height: 88px;
+  border-radius: 12px;
+  color: #284585;
+  background: #edf3ff;
+}
+
+.triwulan-document-icon span {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.triwulan-document-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.triwulan-document-label {
+  display: inline-block;
+  margin-bottom: 8px;
+  padding: 4px 10px;
+  border-radius: 20px;
+  color: #106b42;
+  background: #eaf5e4;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.triwulan-page .triwulan-document-info h2 {
+  margin: 0;
+  color: #284585;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.triwulan-page .triwulan-document-info p {
+  margin: 6px 0 0;
+  color: #6b7280;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.triwulan-view {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  gap: 9px;
+  min-height: 42px;
+  padding: 10px 16px;
+  border: 1px solid #284585;
+  border-radius: 8px;
+  color: #fff;
+  background: #284585;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.4;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.triwulan-view:hover {
+  background: #1c346b;
+}
+
+/* LAPORAN BELUM TERSEDIA */
+
+.triwulan-empty {
+  padding: 32px 24px;
+  border: 1px dashed #c6d2e2;
+  border-radius: 18px;
+  background: rgb(255 255 255 / 90%);
+  text-align: center;
+}
+
+.triwulan-empty-icon {
+  display: grid;
+  place-items: center;
+  width: 58px;
+  height: 58px;
+  margin: 0 auto 14px;
+  border-radius: 50%;
+  color: #687b9a;
+  background: #edf2f8;
+}
+
+.triwulan-page .triwulan-empty h2 {
+  margin: 0;
+  color: #284585;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.triwulan-page .triwulan-empty p {
+  margin: 10px 0 0;
+  color: #6b7280;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* PRATINJAU LAPORAN */
+
+.triwulan-preview {
+  width: 100%;
+  max-width: 1100px;
+  margin: 28px auto 0;
+  overflow: hidden;
+  border: 1px solid #dfe6ef;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgb(40 69 133 / 7%);
+}
+
+.triwulan-preview-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 22px 24px;
+  border-bottom: 1px solid #e5eaf1;
+}
+
+.triwulan-preview-label {
+  display: block;
+  margin-bottom: 5px;
+  color: #106b42;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.triwulan-page .triwulan-preview-heading h2 {
+  margin: 0;
+  color: #284585;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.triwulan-close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  gap: 9px;
+  min-height: 38px;
+  padding: 7px 12px;
+  border: 1px solid #d5deeb;
+  border-radius: 7px;
+  color: #284585;
+  background: #fff;
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.triwulan-close span {
+  font-size: 22px;
+  line-height: 1;
+}
+
+.triwulan-close:hover {
+  background: #edf3ff;
+}
+
+/* NAVIGASI HALAMAN */
+
+.triwulan-preview-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 24px;
+  border-bottom: 1px solid #e5eaf1;
+  background: #f8faff;
+}
+
+.triwulan-preview-toolbar button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 38px;
+  padding: 8px 12px;
+  border: 1px solid #d5deeb;
+  border-radius: 7px;
+  color: #284585;
+  background: #fff;
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.triwulan-preview-toolbar button:hover:not(:disabled) {
+  background: #edf3ff;
+}
+
+.triwulan-preview-toolbar button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.triwulan-preview-toolbar button span {
+  font-size: 20px;
+  line-height: 1;
+}
+
+.triwulan-page .triwulan-preview-toolbar p {
+  margin: 0;
+  color: #52627e;
+  font-size: 13px;
+  text-align: center;
+}
+
+/* GAMBAR HALAMAN DOKUMEN */
+
+.triwulan-preview-paper {
+  position: relative;
+  min-height: 260px;
+  padding: 24px;
+  background: #e9edf3;
+}
+
+.triwulan-page-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0 auto;
+  background: #fff;
+  box-shadow: 0 3px 14px rgb(0 0 0 / 10%);
+}
+
+.triwulan-page-image.is-hidden {
+  display: none;
+}
+
+.triwulan-page .triwulan-image-notice {
+  margin: 0;
+  padding: 40px 20px;
+  color: #52627e;
+  font-size: 14px;
+  line-height: 1.7;
+  text-align: center;
+}
+
+.triwulan-image-error {
+  padding: 28px 20px;
+  text-align: center;
+}
+
+.triwulan-page .triwulan-image-error p {
+  margin: 0;
+  color: #9b3434;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.triwulan-image-error button,
+.triwulan-load-error button {
+  margin-top: 14px;
+  padding: 8px 14px;
+  border: 1px solid #d5deeb;
+  border-radius: 7px;
+  color: #284585;
+  background: #fff;
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.triwulan-image-error button:hover,
+.triwulan-load-error button:hover {
+  background: #edf3ff;
+}
+
+.triwulan-page .triwulan-preview-caption {
+  margin: 0;
+  padding: 14px 20px;
+  border-top: 1px solid #e5eaf1;
+  color: #6b7280;
+  font-size: 12px;
+  line-height: 1.6;
+  text-align: center;
+}
+
+/* PESAN GAGAL MEMUAT DAFTAR */
+
+.triwulan-load-error {
+  max-width: 960px;
+  margin: 28px auto 0;
+  padding: 20px;
+  border: 1px solid #efd5d5;
+  border-radius: 12px;
+  background: #fff8f8;
+  text-align: center;
+}
+
+.triwulan-page .triwulan-load-error p {
+  margin: 0;
+  color: #9b3434;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* FOKUS TOMBOL */
+
+.triwulan-search-button:focus-visible,
+.triwulan-view:focus-visible,
+.triwulan-close:focus-visible,
+.triwulan-preview-toolbar button:focus-visible,
+.triwulan-image-error button:focus-visible,
+.triwulan-load-error button:focus-visible {
+  outline: 3px solid #8fc640;
+  outline-offset: 3px;
+}
+
+/* TABLET */
+
+@media (max-width: 991px) {
+  .triwulan-document {
+    flex-wrap: wrap;
+  }
+
+  .triwulan-view {
+    margin-left: 98px;
+  }
+}
+
+/* HANDPHONE */
+
+@media (max-width: 575px) {
+  .triwulan-page {
+    padding: 24px 5% 60px;
+  }
+
+  .triwulan-page .triwulan-title {
+    font-size: 22px;
+  }
+
+  .triwulan-page .triwulan-description {
+    margin-top: 24px;
+    font-size: 14px;
+    text-align: left;
+  }
+
+  .triwulan-filter {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+    margin-top: 26px;
+  }
+
+  .triwulan-filter select,
+  .triwulan-search-button {
+    width: 100%;
+  }
+
+  .triwulan-filter select {
+    font-size: 16px;
+  }
+
+  .triwulan-document {
+    align-items: flex-start;
+    gap: 15px;
+    padding: 20px;
+  }
+
+  .triwulan-document-icon {
+    width: 56px;
+    height: 70px;
+  }
+
+  .triwulan-document-icon svg {
+    width: 26px;
+    height: 26px;
+  }
+
+  .triwulan-page .triwulan-document-info h2 {
+    font-size: 16px;
+  }
+
+  .triwulan-page .triwulan-document-info p {
+    font-size: 12px;
+  }
+
+  .triwulan-view {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .triwulan-preview-heading {
+    align-items: flex-start;
+    gap: 12px;
+    padding: 18px 16px;
+  }
+
+  .triwulan-page .triwulan-preview-heading h2 {
+    font-size: 15px;
+  }
+
+  .triwulan-close {
+    padding: 6px 9px;
+  }
+
+  .triwulan-preview-toolbar {
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 12px;
+  }
+
+  .triwulan-page .triwulan-preview-toolbar p {
+    order: -1;
+    width: 100%;
+  }
+
+  .triwulan-preview-toolbar button {
+    flex: 1;
+  }
+
+  .triwulan-preview-paper {
+    min-height: 180px;
+    padding: 10px;
+  }
+}
+
+/* PENGURANGAN ANIMASI */
+
+@media (prefers-reduced-motion: reduce) {
+  .triwulan-search-button,
+  .triwulan-view {
+    transition: none;
+  }
+}

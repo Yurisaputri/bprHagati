@@ -1,0 +1,458 @@
+/* HALAMAN PENGAJUAN DEPOSITO */
+.pengajuan-deposito-page {
+  width: 100%;
+  padding: 22px 5.6% 70px;
+  background: transparent;
+  color: #111;
+  font-family: "Poppins", sans-serif;
+}
+
+.pengajuan-deposito-page *,
+.pengajuan-deposito-page *::before,
+.pengajuan-deposito-page *::after {
+  box-sizing: border-box;
+}
+
+.pengajuan-deposito-page .pd-page-title {
+  margin: 0;
+  padding-bottom: 12px;
+  border-bottom: 4px solid #87bd3f;
+  color: #173c87;
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.pengajuan-deposito-page .pd-intro {
+  margin: 22px 0 42px;
+  color: #000;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.pengajuan-deposito-page .pd-required {
+  color: #c62828;
+  font-weight: 700;
+}
+
+.pengajuan-deposito-page .pd-optional {
+  color: #666;
+  font-size: 13px;
+  font-weight: 400;
+}
+
+/* BAGIAN FORMULIR */
+.pengajuan-deposito-page .pd-section {
+  min-width: 0;
+  margin: 0 0 28px;
+  padding: 0;
+  border: 0;
+}
+
+.pengajuan-deposito-page .pd-section > legend {
+  float: none;
+  width: 100%;
+  margin: 0 0 22px;
+  padding: 0 0 5px;
+  border-bottom: 1px solid #888;
+  color: #000;
+  font-size: 25px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.pengajuan-deposito-page .pd-fields {
+  width: min(100%, 620px);
+  margin: 0 auto;
+}
+
+.pengajuan-deposito-page .pd-field {
+  min-width: 0;
+  margin-bottom: 22px;
+}
+
+.pengajuan-deposito-page .pd-fields > .pd-field:last-child {
+  margin-bottom: 0;
+}
+
+.pengajuan-deposito-page .pd-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+  color: #000;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.pengajuan-deposito-page .pd-label > i {
+  flex-shrink: 0;
+  font-size: 22px;
+  line-height: 1;
+}
+
+/* INPUT DAN DROPDOWN */
+.pengajuan-deposito-page .pd-input,
+.pengajuan-deposito-page .pd-select {
+  display: block;
+  width: 100%;
+  min-height: 44px;
+  padding: 8px 12px;
+  border: 1px solid #2d6d68;
+  border-radius: 3px;
+  background: #fff;
+  color: #111;
+  font: inherit;
+  font-size: 16px;
+}
+
+.pengajuan-deposito-page .pd-input:focus,
+.pengajuan-deposito-page .pd-select:focus {
+  border-color: #173c87;
+  outline: 2px solid rgb(40 69 133 / 20%);
+  outline-offset: 2px;
+}
+
+.pengajuan-deposito-page .pd-input::placeholder,
+.pengajuan-deposito-page .pd-money-input input::placeholder {
+  color: #909099;
+}
+
+/* UNGGAH DOKUMEN */
+.pengajuan-deposito-page .pd-upload-row {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.pengajuan-deposito-page .pd-upload-button {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  flex-shrink: 0;
+  width: 270px;
+  min-height: 44px;
+  padding: 8px 22px;
+  border: 1px solid #2d6d68;
+  border-radius: 3px;
+  background: #fff;
+  color: #111;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.pengajuan-deposito-page .pd-upload-button:hover {
+  background: #f0f6f5;
+}
+
+.pengajuan-deposito-page .pd-upload-button > i {
+  font-size: 22px;
+}
+
+.pengajuan-deposito-page .pd-upload-button input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.pengajuan-deposito-page .pd-upload-button:focus-within {
+  outline: 3px solid #87bd3f;
+  outline-offset: 3px;
+}
+
+.pengajuan-deposito-page .pd-file-name {
+  min-width: 0;
+  color: #111;
+  font-size: 16px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+/* DETAIL DEPOSITO */
+.pengajuan-deposito-page .pd-detail-fields {
+  width: min(100%, 740px);
+  margin: 0 auto;
+}
+
+.pengajuan-deposito-page .pd-detail-grid {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  gap: 22px 50px;
+}
+
+.pengajuan-deposito-page .pd-detail-grid .pd-field {
+  margin: 0;
+}
+
+.pengajuan-deposito-page .pd-detail-grid .pd-input,
+.pengajuan-deposito-page .pd-detail-grid .pd-select {
+  border: 1.5px solid #222;
+  border-radius: 0;
+}
+
+/* NOMINAL RUPIAH */
+.pengajuan-deposito-page .pd-money-input {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  border: 1.5px solid #222;
+  background: #fff;
+}
+
+.pengajuan-deposito-page .pd-money-input:focus-within {
+  outline: 2px solid rgb(40 69 133 / 20%);
+  outline-offset: 2px;
+}
+
+.pengajuan-deposito-page .pd-currency {
+  margin-left: 8px;
+  padding: 3px;
+  border-radius: 2px;
+  background: #87bd3f;
+  color: #fff;
+  font-weight: 700;
+}
+
+.pengajuan-deposito-page .pd-money-input input {
+  width: 100%;
+  min-width: 0;
+  min-height: 42px;
+  padding: 8px 12px;
+  border: 0;
+  outline: none;
+  background: transparent;
+  color: #111;
+  font: inherit;
+  font-size: 16px;
+}
+
+/* PERNYATAAN DAN PERSETUJUAN */
+.pengajuan-deposito-page .pd-consents {
+  margin-top: 24px;
+}
+
+.pengajuan-deposito-page .pd-agreement {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 14px;
+  color: #173c87;
+  font-size: 16px;
+  line-height: 1.6;
+  cursor: pointer;
+}
+
+.pengajuan-deposito-page .pd-agreement input {
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  margin-top: 3px;
+  accent-color: #87bd3f;
+}
+
+/* TOMBOL AJUKAN */
+.pengajuan-deposito-page .pd-submit-area {
+  margin-top: 30px;
+  text-align: center;
+}
+
+.pengajuan-deposito-page .pd-submit {
+  width: min(100%, 470px);
+  min-height: 44px;
+  padding: 8px 18px;
+  border: 1.5px solid #222;
+  border-radius: 12px;
+  background: #87bd3f;
+  color: #fff;
+  font-family: inherit;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.pengajuan-deposito-page .pd-submit:hover {
+  background: #78af32;
+}
+
+/* POPUP HIJAU */
+.pengajuan-deposito-page .pd-popup {
+  position: fixed;
+  width: min(710px, calc(100vw - 40px));
+  max-height: calc(100vh - 40px);
+  margin: auto;
+  padding: 34px 42px;
+  overflow-y: auto;
+  border: 0;
+  border-radius: 24px;
+  background: #edf6df;
+  color: #285335;
+  font-family: inherit;
+  box-shadow:
+    0 24px 60px rgb(40 69 133 / 20%),
+    0 6px 18px rgb(0 0 0 / 10%);
+}
+
+.pengajuan-deposito-page .pd-popup::backdrop {
+  background: transparent;
+  backdrop-filter: blur(6px);
+}
+
+.pengajuan-deposito-page .pd-popup-close {
+  position: absolute;
+  top: 12px;
+  right: 16px;
+  padding: 0 6px;
+  border: 0;
+  background: transparent;
+  color: #285335;
+  font-size: 30px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.pengajuan-deposito-page .pd-popup-icon {
+  display: block;
+  margin-bottom: 16px;
+  color: #285335;
+  font-size: 38px;
+  text-align: center;
+}
+
+.pengajuan-deposito-page .pd-popup h2 {
+  margin: 0;
+  padding: 0 15px;
+  color: #285335;
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.pengajuan-deposito-page .pd-popup p {
+  margin: 24px 0 0;
+  color: #285335;
+  font-size: 17px;
+  line-height: 1.7;
+  text-align: justify;
+}
+
+.pengajuan-deposito-page .pd-popup .pd-demo-note {
+  margin-top: 20px;
+  padding: 12px 15px;
+  border-left: 3px solid #285335;
+  border-radius: 8px;
+  background: #dcecc8;
+  font-size: 13px;
+  line-height: 1.6;
+  text-align: left;
+}
+
+.pengajuan-deposito-page .pd-home {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: fit-content;
+  max-width: 100%;
+  margin: 30px auto 0;
+  padding: 10px 18px;
+  border-radius: 10px;
+  background: #284585;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.pengajuan-deposito-page .pd-home:hover {
+  background: #1d3466;
+}
+
+.pengajuan-deposito-page .pd-submit:focus-visible,
+.pengajuan-deposito-page .pd-home:focus-visible,
+.pengajuan-deposito-page .pd-popup-close:focus-visible,
+.pengajuan-deposito-page .pd-agreement input:focus-visible {
+  outline: 3px solid #87bd3f;
+  outline-offset: 3px;
+}
+
+/* TABLET */
+@media (max-width: 991.98px) {
+  .pengajuan-deposito-page {
+    padding: 24px 5% 60px;
+  }
+
+  .pengajuan-deposito-page .pd-detail-grid {
+    gap: 22px 28px;
+  }
+}
+
+/* PONSEL */
+@media (max-width: 575.98px) {
+  .pengajuan-deposito-page {
+    padding-bottom: 45px;
+  }
+
+  .pengajuan-deposito-page .pd-page-title {
+    font-size: 22px;
+  }
+
+  .pengajuan-deposito-page .pd-intro {
+    margin: 20px 0 30px;
+    font-size: 15px;
+  }
+
+  .pengajuan-deposito-page .pd-section > legend {
+    font-size: 21px;
+  }
+
+  .pengajuan-deposito-page .pd-label {
+    font-size: 15px;
+  }
+
+  .pengajuan-deposito-page .pd-detail-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .pengajuan-deposito-page .pd-upload-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .pengajuan-deposito-page .pd-upload-button {
+    width: 100%;
+    font-size: 15px;
+  }
+
+  .pengajuan-deposito-page .pd-agreement {
+    font-size: 14px;
+  }
+
+  .pengajuan-deposito-page .pd-popup {
+    padding: 36px 24px 28px;
+    border-radius: 20px;
+  }
+
+  .pengajuan-deposito-page .pd-popup h2 {
+    font-size: 17px;
+  }
+
+  .pengajuan-deposito-page .pd-popup p {
+    font-size: 14px;
+    text-align: left;
+  }
+
+  .pengajuan-deposito-page .pd-home {
+    font-size: 14px;
+  }
+}

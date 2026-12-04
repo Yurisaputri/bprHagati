@@ -1,0 +1,104 @@
+.pengurus-page {
+  width: min(1120px, 90%);
+  margin: 0 auto;
+  padding: 24px 0 64px;
+  color: #273648;
+  font-family: "Poppins", sans-serif;
+  line-height: 1.65;
+}
+
+.pengurus-page .pengurus-title {
+  margin: 0;
+  padding-bottom: 15px;
+  border-bottom: 3px solid #8abe45;
+  color: #173a7c;
+  font-size: clamp(25px, 4vw, 38px);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.pengurus-page .pengurus-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  margin: 20px 0 18px;
+}
+
+.pengurus-page .pengurus-nav a {
+  color: #244180;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.pengurus-page .pengurus-bagian {
+  margin-top: 34px;
+  scroll-margin-top: 100px;
+}
+
+.pengurus-page .pengurus-bagian h2 {
+  margin: 0 0 14px;
+  color: #173a7c;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.pengurus-page .pengurus-kartu {
+  display: grid;
+  grid-template-columns: 166px minmax(0, 1fr);
+  align-items: start;
+  gap: 28px;
+  margin-bottom: 14px;
+  padding: 22px;
+  border: 1px solid #dce8e8;
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 0.94);
+}
+
+.pengurus-page .pengurus-foto {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 4;
+  border-radius: 5px;
+  object-fit: cover;
+}
+
+.pengurus-page .pengurus-profil h3 {
+  margin: 0;
+  color: #173a7c;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.pengurus-page .pengurus-profil p {
+  max-width: 85ch;
+  margin: 0;
+  font-size: 15px;
+}
+
+.pengurus-page .pengurus-profil p + p {
+  margin-top: 9px;
+}
+
+.pengurus-page .pengurus-profil .pengurus-jabatan {
+  margin-top: 4px;
+  color: #245652;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+@media (max-width: 700px) {
+  .pengurus-page .pengurus-kartu {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 13px;
+    padding: 17px;
+  }
+
+  .pengurus-page .pengurus-foto {
+    width: min(140px, 100%);
+  }
+}

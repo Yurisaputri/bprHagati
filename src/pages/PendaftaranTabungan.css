@@ -1,0 +1,492 @@
+/* HALAMAN PENDAFTARAN TABUNGAN */
+.pendaftaran-tabungan-page {
+  width: 100%;
+  padding: 22px 5.6% 70px;
+  background: transparent;
+  color: #111;
+  font-family: "Poppins", sans-serif;
+}
+
+.pendaftaran-tabungan-page *,
+.pendaftaran-tabungan-page *::before,
+.pendaftaran-tabungan-page *::after {
+  box-sizing: border-box;
+}
+
+.pendaftaran-tabungan-page [hidden] {
+  display: none !important;
+}
+
+.pendaftaran-tabungan-page .pt-page-title {
+  margin: 0 0 22px;
+  padding-bottom: 14px;
+  border-bottom: 3px solid #97c447;
+  color: #2b478f;
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.pendaftaran-tabungan-page .pt-intro {
+  margin: 0 0 42px;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.7;
+  text-align: center;
+}
+
+/* JENIS NASABAH */
+.pendaftaran-tabungan-page .pt-customer-type {
+  margin-bottom: 44px;
+}
+
+.pendaftaran-tabungan-page .pt-customer-type > .pt-field {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin: 0;
+}
+
+.pendaftaran-tabungan-page
+  .pt-customer-type > .pt-field > label {
+  margin: 0;
+}
+
+.pendaftaran-tabungan-page
+  .pt-customer-type .pt-green-select {
+  width: 260px;
+}
+
+/* BAGIAN FORMULIR */
+.pendaftaran-tabungan-page .pt-section {
+  margin-bottom: 28px;
+}
+
+.pendaftaran-tabungan-page .pt-section > h2 {
+  margin: 0 0 20px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid #888;
+  color: #111;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.pendaftaran-tabungan-page .pt-fields {
+  width: 100%;
+  max-width: 620px;
+  min-width: 0;
+  margin: 0 auto;
+  padding: 0;
+  border: 0;
+}
+
+.pendaftaran-tabungan-page .pt-field {
+  min-width: 0;
+  margin-bottom: 20px;
+}
+
+.pendaftaran-tabungan-page label {
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.6;
+}
+
+.pendaftaran-tabungan-page .pt-field > label {
+  display: block;
+  margin-bottom: 7px;
+}
+
+.pendaftaran-tabungan-page .pt-field > label > i {
+  margin-right: 7px;
+}
+
+.pendaftaran-tabungan-page .pt-required {
+  color: #ba2435;
+}
+
+.pendaftaran-tabungan-page .pt-optional {
+  font-weight: 400;
+}
+
+/* INPUT */
+.pendaftaran-tabungan-page .pt-field > input {
+  display: block;
+  width: 100%;
+  min-height: 43px;
+  padding: 8px 12px;
+  border: 1px solid #266568;
+  border-radius: 3px;
+  background: #fff;
+  color: #111;
+  font: inherit;
+}
+
+.pendaftaran-tabungan-page .pt-field > input:focus {
+  border-color: #91c43e;
+  outline: 2px solid #91c43e;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 3px rgb(145 196 62 / 16%);
+}
+
+/* DROPDOWN HIJAU */
+.pendaftaran-tabungan-page .pt-green-select {
+  position: relative;
+  width: 345px;
+  max-width: 100%;
+}
+
+.pendaftaran-tabungan-page .pt-native-select {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+.pendaftaran-tabungan-page .pt-select-button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  min-height: 43px;
+  padding: 7px 14px;
+  border: 1px solid #266568;
+  border-radius: 3px;
+  background: #fff;
+  color: #111;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.pendaftaran-tabungan-page .pt-select-button > i {
+  font-size: 12px;
+}
+
+.pendaftaran-tabungan-page .pt-select-button:focus-visible {
+  outline: 2px solid #91c43e;
+  outline-offset: 2px;
+  background: #f0f7e6;
+}
+
+.pendaftaran-tabungan-page .pt-placeholder {
+  color: #888;
+}
+
+.pendaftaran-tabungan-page .pt-select-menu {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  z-index: 20;
+  width: 100%;
+  margin: 0;
+  padding: 6px;
+  list-style: none;
+  border: 1px solid #cddcb9;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgb(0 0 0 / 12%);
+}
+
+.pendaftaran-tabungan-page .pt-select-menu button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  width: 100%;
+  padding: 9px 12px;
+  border: 0;
+  border-radius: 5px;
+  background: transparent;
+  color: #111;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.pendaftaran-tabungan-page .pt-select-menu button:hover,
+.pendaftaran-tabungan-page .pt-select-menu button:focus-visible,
+.pendaftaran-tabungan-page .pt-select-menu .is-selected {
+  outline: none;
+  background: #91c43e;
+  color: #2b478f;
+}
+
+/* UNGGAH PDF */
+.pendaftaran-tabungan-page .pt-upload-row {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.pendaftaran-tabungan-page .pt-upload-button {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  flex-shrink: 0;
+  min-width: 250px;
+  min-height: 43px;
+  padding: 7px 15px;
+  border: 1px solid #266568;
+  border-radius: 3px;
+  background: #fff;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.pendaftaran-tabungan-page .pt-upload-button input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.pendaftaran-tabungan-page .pt-upload-button:focus-within {
+  outline: 3px solid #97c447;
+  outline-offset: 2px;
+}
+
+.pendaftaran-tabungan-page .pt-file-name {
+  min-width: 0;
+  font-size: 15px;
+  overflow-wrap: anywhere;
+}
+
+.pendaftaran-tabungan-page .pt-warning {
+  margin: 6px 0 0;
+  color: #ba2435;
+  font-size: 13px;
+}
+
+/* PERNYATAAN DAN PERSETUJUAN */
+.pendaftaran-tabungan-page .pt-consents {
+  max-width: 580px;
+  margin: 40px auto;
+}
+
+.pendaftaran-tabungan-page .pt-consent {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 14px;
+  color: #2b478f;
+  font-size: 16px;
+  font-weight: 400;
+  cursor: pointer;
+}
+
+.pendaftaran-tabungan-page .pt-consent input {
+  width: 19px;
+  height: 19px;
+  margin-top: 5px;
+  flex-shrink: 0;
+  accent-color: #97c447;
+}
+
+/* TOMBOL AJUKAN */
+.pendaftaran-tabungan-page .pt-submit {
+  display: block;
+  width: 440px;
+  max-width: 100%;
+  min-height: 44px;
+  margin: 0 auto;
+  padding: 10px 20px;
+  border: 1px solid #222;
+  border-radius: 12px;
+  background: #98c449;
+  color: #fff;
+  font-family: inherit;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.pendaftaran-tabungan-page .pt-submit:hover {
+  background: #82ad38;
+}
+
+.pendaftaran-tabungan-page .pt-required-note {
+  margin: 16px 0 0;
+  color: #666;
+  font-size: 13px;
+  text-align: center;
+}
+
+/* POPUP HIJAU */
+.pendaftaran-tabungan-page .pt-popup {
+  position: fixed;
+  width: min(710px, calc(100vw - 40px));
+  max-height: calc(100vh - 40px);
+  margin: auto;
+  padding: 34px 42px;
+  overflow-y: auto;
+  border: 0;
+  border-radius: 24px;
+  background: #edf6df;
+  color: #285335;
+  font-family: inherit;
+  box-shadow:
+    0 24px 60px rgb(40 69 133 / 20%),
+    0 6px 18px rgb(0 0 0 / 10%);
+}
+
+.pendaftaran-tabungan-page .pt-popup::backdrop {
+  background: transparent;
+  backdrop-filter: blur(6px);
+}
+
+.pendaftaran-tabungan-page .pt-popup-close {
+  position: absolute;
+  top: 12px;
+  right: 16px;
+  padding: 0 6px;
+  border: 0;
+  background: transparent;
+  color: #285335;
+  font-size: 30px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.pendaftaran-tabungan-page .pt-popup-icon {
+  display: block;
+  margin-bottom: 16px;
+  font-size: 38px;
+  text-align: center;
+}
+
+.pendaftaran-tabungan-page .pt-popup h2 {
+  margin: 0;
+  padding: 0 15px;
+  color: #285335;
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.pendaftaran-tabungan-page .pt-popup p {
+  margin: 24px 0 0;
+  color: #285335;
+  font-size: 17px;
+  line-height: 1.7;
+  text-align: justify;
+}
+
+.pendaftaran-tabungan-page .pt-popup .pt-demo-note {
+  margin-top: 20px;
+  padding: 12px 15px;
+  border-left: 3px solid #285335;
+  border-radius: 8px;
+  background: #dcecc8;
+  font-size: 13px;
+  line-height: 1.6;
+  text-align: left;
+}
+
+.pendaftaran-tabungan-page .pt-home {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: fit-content;
+  max-width: 100%;
+  margin: 30px auto 0;
+  padding: 10px 18px;
+  border-radius: 10px;
+  background: #284585;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.pendaftaran-tabungan-page .pt-home:hover {
+  background: #1d3466;
+}
+
+.pendaftaran-tabungan-page .pt-submit:focus-visible,
+.pendaftaran-tabungan-page .pt-home:focus-visible,
+.pendaftaran-tabungan-page .pt-popup-close:focus-visible,
+.pendaftaran-tabungan-page .pt-consent input:focus-visible {
+  outline: 3px solid #97c447;
+  outline-offset: 3px;
+}
+
+/* PONSEL */
+@media (max-width: 600px) {
+  .pendaftaran-tabungan-page {
+    padding: 24px 5% 45px;
+  }
+
+  .pendaftaran-tabungan-page .pt-page-title {
+    font-size: 20px;
+  }
+
+  .pendaftaran-tabungan-page .pt-intro {
+    margin-bottom: 28px;
+    font-size: 15px;
+  }
+
+  .pendaftaran-tabungan-page .pt-customer-type {
+    margin-bottom: 30px;
+  }
+
+  .pendaftaran-tabungan-page .pt-customer-type > .pt-field {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .pendaftaran-tabungan-page .pt-section > h2 {
+    font-size: 21px;
+  }
+
+  .pendaftaran-tabungan-page label {
+    font-size: 15px;
+  }
+
+  .pendaftaran-tabungan-page .pt-upload-row {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .pendaftaran-tabungan-page .pt-upload-button {
+    min-width: 0;
+    max-width: 100%;
+    font-size: 15px;
+  }
+
+  .pendaftaran-tabungan-page .pt-consents {
+    margin: 30px auto;
+  }
+
+  .pendaftaran-tabungan-page .pt-popup {
+    padding: 36px 24px 28px;
+    border-radius: 20px;
+  }
+
+  .pendaftaran-tabungan-page .pt-popup h2 {
+    font-size: 17px;
+  }
+
+  .pendaftaran-tabungan-page .pt-popup p {
+    font-size: 14px;
+    text-align: left;
+  }
+
+  .pendaftaran-tabungan-page .pt-home {
+    font-size: 14px;
+  }
+}

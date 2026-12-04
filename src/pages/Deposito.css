@@ -1,0 +1,205 @@
+/* HALAMAN DEPOSITO */
+.deposito-page {
+  width: 100%;
+  padding: 22px 5.6% 80px;
+  background: transparent;
+  color: #111;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Judul halaman */
+.deposito-page .deposito-title {
+  margin: 0 0 22px;
+  padding-bottom: 12px;
+  border-bottom: 4px solid #87bd3f;
+  color: #173c87;
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+/* Menu kiri dan isi kanan */
+.deposito-page .deposito-layout {
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr);
+  align-items: start;
+  gap: 40px;
+}
+
+/* Menu samping */
+.deposito-page .deposito-sidebar {
+  position: sticky;
+  top: 110px;
+  align-self: start;
+  max-height: calc(100vh - 130px);
+  overflow-y: auto;
+}
+
+.deposito-page .deposito-sidebar h2 {
+  margin: 0 0 14px;
+  color: #173c87;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.deposito-page .deposito-sidebar-menu,
+.deposito-page .deposito-kredit-menu {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.deposito-page .deposito-sidebar-menu > li {
+  margin-bottom: 12px;
+}
+
+.deposito-page .deposito-sidebar a {
+  color: #173c87;
+  font-size: 16px;
+  line-height: 1.5;
+  text-decoration: none;
+}
+
+.deposito-page .deposito-sidebar a:hover {
+  color: #567e20;
+}
+
+.deposito-page .deposito-sidebar a.is-active {
+  color: #106b42;
+  font-weight: 700;
+}
+
+.deposito-page .deposito-kredit-menu {
+  padding: 12px 0 0 16px;
+}
+
+.deposito-page .deposito-kredit-menu li {
+  margin-bottom: 12px;
+}
+
+.deposito-page .deposito-kredit-menu li:last-child {
+  margin-bottom: 0;
+}
+
+/* Isi deposito */
+.deposito-page .deposito-content {
+  min-width: 0;
+  color: #111;
+}
+
+.deposito-page .deposito-intro {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.65;
+  text-align: justify;
+}
+
+/* Area foto sementara */
+.deposito-page .deposito-photo {
+  width: min(100%, 400px);
+  aspect-ratio: 4 / 3;
+  margin: 20px auto 26px;
+  background-color: #d9d9d9;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+/* Bagian keuntungan, fitur, dan persyaratan */
+.deposito-page .deposito-section {
+  margin-bottom: 26px;
+}
+
+.deposito-page .deposito-section:last-child {
+  margin-bottom: 0;
+}
+
+.deposito-page .deposito-section h2 {
+  margin: 0 0 18px;
+  padding-bottom: 8px;
+  border-bottom: 3px solid #87bd3f;
+  color: #173c87;
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.deposito-page .deposito-list {
+  display: grid;
+  gap: 16px;
+  margin: 0;
+  padding: 0 18px;
+  list-style: none;
+}
+
+.deposito-page .deposito-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.deposito-page .deposito-list i {
+  flex-shrink: 0;
+  width: 22px;
+  color: #111;
+  font-size: 21px;
+  line-height: 1.2;
+}
+
+/* Laptop kecil */
+@media (max-width: 991.98px) {
+  .deposito-page {
+    padding: 24px 5% 60px;
+  }
+
+  .deposito-page .deposito-layout {
+    grid-template-columns: 190px minmax(0, 1fr);
+    gap: 24px;
+  }
+
+  .deposito-page .deposito-sidebar a,
+  .deposito-page .deposito-intro,
+  .deposito-page .deposito-list li {
+    font-size: 14px;
+  }
+}
+
+/* Ponsel */
+@media (max-width: 575.98px) {
+  .deposito-page {
+    padding: 24px 5% 45px;
+  }
+
+  .deposito-page .deposito-title {
+    font-size: 22px;
+  }
+
+  .deposito-page .deposito-layout {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .deposito-page .deposito-sidebar {
+    position: static;
+    max-height: none;
+    overflow-y: visible;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #ddd;
+  }
+
+  .deposito-page .deposito-section h2 {
+    font-size: 15px;
+  }
+
+  .deposito-page .deposito-list {
+    padding: 0;
+    gap: 14px;
+  }
+
+  .deposito-page .deposito-list li {
+    font-size: 13px;
+    gap: 10px;
+  }
+}

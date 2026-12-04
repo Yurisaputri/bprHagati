@@ -1,0 +1,356 @@
+/* HALAMAN SIMULASI KREDIT */
+
+.simulasi-page {
+  width: 100%;
+  min-height: 680px;
+  padding: 22px 5.6% 80px;
+  color: #111;
+  font-family: "Poppins", Arial, sans-serif;
+}
+
+.simulasi-page,
+.simulasi-page * {
+  box-sizing: border-box;
+}
+
+.simulasi-page .simulasi-title {
+  margin: 0;
+  padding-bottom: 12px;
+  border-bottom: 4px solid #95c44b;
+  color: #264387;
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.simulasi-page .simulasi-pengantar {
+  margin: 22px 0 38px;
+  color: #111;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.5;
+  text-align: center;
+}
+
+/* FORM KIRI DAN HASIL KANAN */
+
+.simulasi-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: start;
+  column-gap: clamp(40px, 11vw, 160px);
+}
+
+.simulasi-form {
+  min-width: 0;
+}
+
+.simulasi-field {
+  margin-bottom: 22px;
+}
+
+.simulasi-field > label,
+.simulasi-metode > legend {
+  display: block;
+  margin: 0 0 8px;
+  padding: 0;
+  color: #111;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.simulasi-field select {
+  display: block;
+  width: 100%;
+  height: 44px;
+  padding: 6px 12px;
+  border: 2px solid #333;
+  border-radius: 0;
+  background-color: transparent;
+  color: #111;
+  font: inherit;
+  font-size: 19px;
+  cursor: pointer;
+}
+
+/* JUMLAH PINJAMAN */
+
+.simulasi-input-uang {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  height: 44px;
+  padding: 3px 12px;
+  border: 2px solid #333;
+  background: transparent;
+}
+
+.simulasi-input-uang > span {
+  flex-shrink: 0;
+  padding: 2px;
+  border-radius: 4px;
+  background: #95c44b;
+  color: #fff;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.simulasi-input-uang input {
+  width: 100%;
+  min-width: 0;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: #111;
+  font: inherit;
+  font-size: 19px;
+}
+
+.simulasi-input-uang input:focus {
+  outline: none;
+}
+
+.simulasi-input-uang:focus-within,
+.simulasi-field select:focus-visible {
+  outline: 2px solid #264387;
+  outline-offset: 3px;
+}
+
+/* METODE BUNGA */
+
+.simulasi-metode {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.simulasi-metode > legend {
+  float: none;
+  width: auto;
+}
+
+.simulasi-radio-group {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  padding: 7px 12px 8px;
+  border-bottom: 2px solid #555;
+}
+
+.simulasi-radio-group label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0;
+  color: #111;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.simulasi-radio-group input {
+  appearance: none;
+  -webkit-appearance: none;
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  margin: 0;
+  border: 1px solid #111;
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+}
+
+.simulasi-radio-group input:checked {
+  border-color: #95c44b;
+  background: #95c44b;
+}
+
+.simulasi-radio-group input:focus-visible {
+  outline: 2px solid #264387;
+  outline-offset: 4px;
+}
+
+.simulasi-page .simulasi-peringatan {
+  margin: 5px 0 20px;
+  color: #f00;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* TOMBOL */
+
+.simulasi-submit {
+  display: block;
+  width: 100%;
+  min-height: 44px;
+  padding: 6px 16px;
+  border: 2px solid #222;
+  border-radius: 12px;
+  background: #95c44b;
+  color: #fff;
+  font: inherit;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.4;
+  cursor: pointer;
+}
+
+.simulasi-submit:hover {
+  background: #83b43b;
+}
+
+.simulasi-submit:focus-visible {
+  outline: 3px solid #264387;
+  outline-offset: 4px;
+}
+
+.simulasi-page .simulasi-error {
+  margin: 12px 0 0;
+  color: #bd2525;
+  font-size: 14px;
+}
+
+.simulasi-page .simulasi-info {
+  margin: 12px 0 0;
+  color: #555;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* HASIL SIMULASI */
+
+.simulasi-hasil-area {
+  min-width: 0;
+}
+
+.simulasi-hasil {
+  padding: 0 12px;
+  border: 2px solid #111;
+  background: transparent;
+}
+
+.simulasi-page .simulasi-hasil h2 {
+  margin: 0;
+  padding: 15px 0;
+  border-bottom: 1px solid #333;
+  color: #111;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.4;
+  text-align: center;
+}
+
+.simulasi-rincian {
+  margin: 0;
+}
+
+.simulasi-baris {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 65px;
+  padding: 16px 0;
+  border-bottom: 1px solid #333;
+}
+
+.simulasi-baris:last-child {
+  border-bottom: 0;
+}
+
+.simulasi-baris dt {
+  margin: 0;
+  color: #111;
+  font-size: 19px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.simulasi-baris dd {
+  flex-shrink: 0;
+  margin: 0;
+  color: #264387;
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.5;
+  text-align: right;
+}
+
+.simulasi-pencairan dd {
+  color: #95c44b;
+}
+
+.simulasi-page .simulasi-catatan-hasil {
+  margin: 0;
+  padding: 12px 0;
+  border-top: 1px solid #333;
+  color: #555;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* TABLET */
+
+@media (max-width: 991.98px) {
+  .simulasi-page {
+    padding: 24px 5% 60px;
+  }
+
+  .simulasi-layout {
+    column-gap: 32px;
+  }
+
+  .simulasi-baris {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .simulasi-baris dt,
+  .simulasi-baris dd {
+    font-size: 16px;
+  }
+}
+
+/* HANDPHONE */
+
+@media (max-width: 767px) {
+  .simulasi-page {
+    min-height: 0;
+    padding: 24px 5% 45px;
+  }
+
+  .simulasi-page .simulasi-title {
+    font-size: 22px;
+  }
+
+  .simulasi-page .simulasi-pengantar {
+    margin: 20px 0 28px;
+    font-size: 17px;
+  }
+
+  .simulasi-layout {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .simulasi-field > label,
+  .simulasi-metode > legend {
+    font-size: 18px;
+  }
+
+  .simulasi-field select,
+  .simulasi-input-uang input,
+  .simulasi-radio-group label {
+    font-size: 17px;
+  }
+
+  .simulasi-submit {
+    font-size: 18px;
+  }
+}

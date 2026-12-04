@@ -1,0 +1,178 @@
+.berita-page {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  min-height: max(620px, calc(88vw - 76px));
+  padding: 22px 5.6% 76px;
+  background: #fff;
+  color: #111;
+  font-family: "Poppins", sans-serif;
+}
+
+.berita-page::before {
+  position: absolute;
+  top: 74px;
+  left: 50%;
+  z-index: -1;
+  width: min(670px, 78%);
+  height: clamp(320px, 50vw, 560px);
+  background: url("/asset/hijau.png") center / contain no-repeat;
+  opacity: 0.14;
+  transform: translateX(-50%);
+  pointer-events: none;
+  content: "";
+}
+
+.berita-page .berita-page-title {
+  margin: 0 0 18px;
+  padding-bottom: 10px;
+  border-bottom: 4px solid #90c346;
+  color: #213e84;
+  font-size: clamp(20px, 2.2vw, 32px);
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.berita-page .berita-panel {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: clamp(34px, 5.15vw, 72px) clamp(24px, 4.2vw, 60px);
+  background: #fff;
+  box-shadow: 0 11px 15px rgb(0 0 0 / 24%);
+}
+
+.berita-page .berita-batik {
+  position: absolute;
+  top: 7%;
+  left: 55%;
+  z-index: -1;
+  width: 26%;
+  height: 86%;
+  object-fit: contain;
+  transform: scaleX(-1);
+  pointer-events: none;
+  user-select: none;
+}
+
+.berita-page .berita-card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(16px, 2.75vw, 40px);
+}
+
+.berita-page .berita-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 0;
+  padding: clamp(9px, 1vw, 14px);
+  border: 1px solid #333;
+  border-radius: 12px;
+  background: #fff;
+  text-align: center;
+}
+
+.berita-page .berita-media {
+  position: relative;
+  width: 100%;
+}
+
+.berita-page .berita-foto {
+  display: block;
+  width: 100%;
+  aspect-ratio: 2.5 / 1;
+  object-fit: cover;
+  object-position: center 30%;
+}
+
+.berita-page .berita-foto[src="/asset/berita3.webp"] {
+  object-position: center 100%;
+}
+
+.berita-page .berita-media time {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  padding: 2px 7px;
+  background: #fff;
+  color: #111;
+  font-size: clamp(9px, 0.9vw, 12px);
+  line-height: 1.35;
+}
+
+.berita-page .berita-item h2 {
+  display: grid;
+  flex: 1;
+  place-items: center;
+  width: 100%;
+  margin: 5px 0 7px;
+  color: #111;
+  font-size: clamp(12px, 1.17vw, 17px);
+  font-weight: 700;
+  line-height: 1.4;
+  overflow-wrap: break-word;
+}
+
+.berita-page .berita-detail-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 10px;
+  border: 0;
+  border-radius: 999px;
+  background: #106b42;
+  color: #fff;
+  font-family: inherit;
+  font-size: clamp(10px, 0.95vw, 13px);
+  font-weight: 500;
+  line-height: 1.4;
+  text-decoration: none;
+}
+
+.berita-page a.berita-detail-button:hover {
+  background: #0b5031;
+  color: #fff;
+}
+
+.berita-page a.berita-detail-button:focus-visible {
+  outline: 2px solid #213e84;
+  outline-offset: 3px;
+}
+
+.berita-page .berita-detail-button:disabled {
+  cursor: default;
+  opacity: 0.7;
+}
+
+@media (max-width: 767.98px) {
+  .berita-page {
+    min-height: 0;
+    padding: 24px 5% 64px;
+  }
+
+  .berita-page .berita-panel {
+    padding: 28px 20px;
+  }
+
+  .berita-page .berita-card-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .berita-page .berita-batik {
+    right: 0;
+    left: auto;
+    width: 48%;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .berita-page .berita-card-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .berita-page .berita-item h2 {
+    margin: 10px 0;
+    font-size: 14px;
+  }
+}

@@ -1,0 +1,204 @@
+/* HALAMAN DAFTAR */
+
+.pengunjung-daftar-page {
+  padding: 20px 0;
+}
+
+.pengunjung-daftar-page .pengunjung-daftar-card {
+  width: 440px;
+  padding: 20px 26px 16px;
+}
+
+.pengunjung-daftar-card .pengunjung-login-logo {
+  width: 190px;
+  margin-bottom: 12px;
+}
+
+.pengunjung-daftar-card h1 {
+  margin: 0 0 5px;
+  color: #284585;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.pengunjung-daftar-card .pengunjung-login-intro {
+  max-width: 340px;
+  margin: 0 0 14px;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+/* SEMUA KOLOM DISUSUN KE BAWAH */
+
+.pengunjung-daftar-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.pengunjung-daftar-fields .pengunjung-login-field {
+  min-width: 0;
+  margin: 0;
+}
+
+.pengunjung-daftar-fields .pengunjung-login-field label {
+  display: block;
+  margin-bottom: 4px;
+  color: #087445;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+/* KOLOM INPUT DAN IKON */
+
+.pengunjung-daftar-fields .pengunjung-login-input {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  min-height: 40px;
+  padding: 0 11px;
+  border: 1px solid #284585;
+  border-radius: 9px;
+  background: #fff;
+}
+
+.pengunjung-daftar-fields .pengunjung-login-input > svg {
+  flex-shrink: 0;
+  width: 22px;
+  height: 22px;
+  color: #284585;
+}
+
+.pengunjung-daftar-fields .pengunjung-login-input input {
+  flex: 1;
+  width: 100%;
+  min-width: 0;
+  min-height: 38px;
+  margin: 0;
+  padding: 7px 0;
+  border: 0;
+  outline: none;
+  color: #222;
+  background: transparent;
+  font: inherit;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.pengunjung-daftar-fields input::placeholder {
+  color: #91919b;
+}
+
+.pengunjung-daftar-fields input[type="date"] {
+  appearance: auto;
+  -webkit-appearance: auto;
+}
+
+.pengunjung-daftar-fields .pengunjung-login-input:focus-within {
+  box-shadow: 0 0 0 3px rgb(40 69 133 / 13%);
+}
+
+.pengunjung-daftar-fields .pengunjung-login-eye {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 30px;
+  height: 32px;
+  padding: 0;
+  border: 0;
+  border-radius: 5px;
+  color: #284585;
+  background: transparent;
+  cursor: pointer;
+}
+
+.pengunjung-daftar-fields .pengunjung-login-eye:hover {
+  background: #edf3ff;
+}
+
+/* PETUNJUK DAN TOMBOL */
+
+.pengunjung-daftar-petunjuk {
+  margin: 7px 0 14px;
+  color: #656b77;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.pengunjung-daftar-card .pengunjung-login-button {
+  min-height: 38px;
+  padding: 6px 16px;
+  font-size: 17px;
+}
+
+.pengunjung-daftar-masuk {
+  margin: 11px 0 0;
+  color: #111;
+  font-size: 12px;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.pengunjung-daftar-masuk a {
+  color: #284585;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.pengunjung-daftar-masuk a:hover {
+  text-decoration: underline;
+}
+
+.pengunjung-daftar-masuk a:focus-visible {
+  outline: 3px solid #8fc640;
+  outline-offset: 3px;
+}
+
+.pengunjung-daftar-card .pengunjung-login-security {
+  margin: 14px 0 0;
+  padding-top: 11px;
+  font-size: 11px;
+}
+
+.pengunjung-daftar-card .pengunjung-login-security svg {
+  width: 18px;
+  height: 18px;
+}
+
+/* PONSEL */
+
+@media (max-width: 575px) {
+  .pengunjung-daftar-page {
+    padding: 24px 0;
+  }
+
+  .pengunjung-daftar-page .pengunjung-daftar-card {
+    width: 100%;
+    padding: 24px 22px 20px;
+  }
+
+  .pengunjung-daftar-card .pengunjung-login-logo {
+    width: 190px;
+  }
+
+  .pengunjung-daftar-fields {
+    gap: 12px;
+  }
+
+  .pengunjung-daftar-fields .pengunjung-login-input {
+    min-height: 44px;
+  }
+
+  .pengunjung-daftar-fields .pengunjung-login-input input {
+    min-height: 42px;
+    font-size: 16px;
+  }
+
+  .pengunjung-daftar-card .pengunjung-login-button {
+    width: 100%;
+    min-height: 42px;
+  }
+}

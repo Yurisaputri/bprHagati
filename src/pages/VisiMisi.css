@@ -1,0 +1,147 @@
+/* HALAMAN VISI DAN MISI */
+.visi-misi-page {
+  width: 100%;
+  padding: 22px 5.6% 90px;
+  background: transparent;
+  color: #111;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Judul halaman */
+.visi-misi-page .vision-page-title {
+  margin: 0 0 24px;
+  padding-bottom: 12px;
+  border-bottom: 4px solid #87bd3f;
+  color: #173c87;
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+/* Susunan dua kolom */
+.visi-misi-page .vision-mission-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 30px;
+  width: 88%;
+  margin: 0 auto;
+}
+
+/* Kotak visi dan misi */
+.visi-misi-page .vm-card {
+  min-width: 0;
+  padding: 16px 14px;
+  background: linear-gradient(
+    180deg,
+    #55bed8 0%,
+    #3865b1 100%
+  );
+  color: #fff;
+}
+
+/* Ikon dan judul kotak */
+.visi-misi-page .vm-card-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 10px 12px;
+  border-bottom: 2px solid rgb(255 255 255 / 90%);
+}
+
+.visi-misi-page .vm-card-heading i {
+  flex-shrink: 0;
+  font-size: 38px;
+  line-height: 1;
+}
+
+.visi-misi-page .vm-card-heading h2 {
+  margin: 0;
+  color: #fff;
+  font-size: 26px;
+  font-weight: 700;
+}
+
+/* Isi visi */
+.visi-misi-page .vision-text {
+  margin: 10px 22px 0;
+  color: #fff;
+  font-size: 17px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+/* Daftar misi */
+.visi-misi-page .mission-list {
+  margin: 18px 24px 0;
+  padding-left: 35px;
+  color: #fff;
+  font-size: 17px;
+  line-height: 1.45;
+}
+
+.visi-misi-page .mission-list li {
+  padding-left: 1px;
+  margin-bottom: 2px;
+}
+
+.visi-misi-page .mission-list li:last-child {
+  margin-bottom: 0;
+}
+
+/* Layar maksimal 991.98px */
+@media (max-width: 991.98px) {
+  .visi-misi-page {
+    padding: 24px 5% 65px;
+  }
+
+  .visi-misi-page .vision-mission-grid {
+    width: 100%;
+    gap: 24px;
+  }
+
+  .visi-misi-page .vision-text,
+  .visi-misi-page .mission-list {
+    font-size: 15px;
+  }
+
+  .visi-misi-page .mission-list {
+    margin-right: 12px;
+    margin-left: 12px;
+    padding-left: 28px;
+  }
+}
+
+/* Layar ponsel */
+@media (max-width: 575.98px) {
+  .visi-misi-page {
+    padding: 24px 5% 45px;
+  }
+
+  .visi-misi-page .vision-page-title {
+    font-size: 22px;
+  }
+
+  .visi-misi-page .vision-mission-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .visi-misi-page .vm-card {
+    padding: 18px 16px;
+  }
+
+  .visi-misi-page .vm-card-heading h2 {
+    font-size: 24px;
+  }
+
+  .visi-misi-page .vision-text {
+    margin: 14px 8px 0;
+  }
+
+  .visi-misi-page .mission-list {
+    margin-top: 16px;
+    font-size: 15px;
+    line-height: 1.6;
+  }
+}

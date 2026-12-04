@@ -1,0 +1,52 @@
+.kembali-ke-atas {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 1020;
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  padding: 0;
+  border: 1px solid rgb(255 255 255 / 40%);
+  border-radius: 50%;
+  background: #264387;
+  color: #fff;
+  box-shadow: 0 6px 18px rgb(38 67 135 / 25%);
+  font-size: 23px;
+  cursor: pointer;
+  transition:
+    transform 0.2s ease,
+    background-color 0.2s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .kembali-ke-atas:hover {
+    transform: translateY(-4px);
+    background: #106b42;
+  }
+}
+
+.kembali-ke-atas:focus-visible {
+  outline: 3px solid #8fc640;
+  outline-offset: 4px;
+}
+
+@media (max-width: 575.98px) {
+  .kembali-ke-atas {
+    right: 16px;
+    bottom: 16px;
+    width: 42px;
+    height: 42px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .kembali-ke-atas {
+    transition: none;
+  }
+
+  .kembali-ke-atas:hover {
+    transform: none;
+  }
+}

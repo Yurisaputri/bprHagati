@@ -1,0 +1,516 @@
+/* HALAMAN LAPORAN TAHUNAN */
+
+.tahunan-page {
+  width: 100%;
+  min-height: 65vh;
+  padding: 28px 5.6% 90px;
+  color: #111;
+}
+
+.tahunan-page,
+.tahunan-page * {
+  box-sizing: border-box;
+}
+
+.tahunan-page .tahunan-title {
+  margin: 0;
+  padding-bottom: 14px;
+  border-bottom: 4px solid #8fc640;
+  color: #284585;
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.tahunan-page .tahunan-description {
+  max-width: 850px;
+  margin: 28px auto 0;
+  color: #333;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.7;
+  text-align: center;
+}
+
+/* FILTER PERIODE */
+
+.tahunan-filter {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  margin: 34px auto 0;
+}
+
+.tahunan-filter label {
+  color: #284585;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.tahunan-filter select {
+  width: 220px;
+  height: 46px;
+  padding: 8px 14px;
+  border: 1px solid #b9c5d8;
+  border-radius: 9px;
+  color: #222;
+  background: #fff;
+  font: inherit;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.tahunan-filter select:focus-visible {
+  outline: 3px solid rgb(40 69 133 / 20%);
+  outline-offset: 2px;
+  border-color: #284585;
+}
+
+.tahunan-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 46px;
+  padding: 10px 20px;
+  border: 0;
+  border-radius: 9px;
+  color: #fff;
+  background: #106b42;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.tahunan-button:hover {
+  background: #0b5735;
+  box-shadow: 0 5px 12px rgb(16 107 66 / 15%);
+}
+
+/* HASIL PENCARIAN */
+
+.tahunan-hasil {
+  width: 100%;
+  max-width: 960px;
+  margin: 32px auto 0;
+}
+
+/* KARTU DOKUMEN */
+
+.tahunan-document {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  padding: 26px;
+  border: 1px solid #dfe6ef;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgb(40 69 133 / 7%);
+}
+
+.tahunan-document-icon {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  gap: 5px;
+  width: 76px;
+  height: 88px;
+  border-radius: 12px;
+  color: #284585;
+  background: #edf3ff;
+}
+
+.tahunan-document-icon span {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.tahunan-document-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.tahunan-document-label {
+  display: inline-block;
+  margin-bottom: 8px;
+  padding: 4px 10px;
+  border-radius: 20px;
+  color: #106b42;
+  background: #eaf5e4;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.tahunan-page .tahunan-document-info h2 {
+  margin: 0;
+  color: #284585;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.tahunan-page .tahunan-document-info p {
+  margin: 6px 0 0;
+  color: #6b7280;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.tahunan-view {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  gap: 9px;
+  min-height: 42px;
+  padding: 10px 16px;
+  border: 1px solid #284585;
+  border-radius: 8px;
+  color: #fff;
+  background: #284585;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.4;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.tahunan-view:hover {
+  background: #1c346b;
+}
+
+/* LAPORAN BELUM TERSEDIA */
+
+.tahunan-empty {
+  padding: 32px 24px;
+  border: 1px dashed #c6d2e2;
+  border-radius: 18px;
+  background: rgb(255 255 255 / 90%);
+  text-align: center;
+}
+
+.tahunan-empty-icon {
+  display: grid;
+  place-items: center;
+  width: 58px;
+  height: 58px;
+  margin: 0 auto 14px;
+  border-radius: 50%;
+  color: #687b9a;
+  background: #edf2f8;
+}
+
+.tahunan-page .tahunan-empty h2 {
+  margin: 0;
+  color: #284585;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.tahunan-page .tahunan-empty p {
+  margin: 10px 0 0;
+  color: #6b7280;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* PRATINJAU LAPORAN */
+
+.tahunan-preview {
+  width: 100%;
+  max-width: 1100px;
+  margin: 28px auto 0;
+  overflow: hidden;
+  border: 1px solid #dfe6ef;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgb(40 69 133 / 7%);
+}
+
+.tahunan-preview-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 22px 24px;
+  border-bottom: 1px solid #e5eaf1;
+}
+
+.tahunan-preview-label {
+  display: block;
+  margin-bottom: 5px;
+  color: #106b42;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.tahunan-page .tahunan-preview-heading h2 {
+  margin: 0;
+  color: #284585;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.tahunan-close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  gap: 9px;
+  min-height: 38px;
+  padding: 7px 12px;
+  border: 1px solid #d5deeb;
+  border-radius: 7px;
+  color: #284585;
+  background: #fff;
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.tahunan-close span {
+  font-size: 22px;
+  line-height: 1;
+}
+
+.tahunan-close:hover {
+  background: #edf3ff;
+}
+
+/* NAVIGASI HALAMAN */
+
+.tahunan-preview-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 24px;
+  border-bottom: 1px solid #e5eaf1;
+  background: #f8faff;
+}
+
+.tahunan-preview-toolbar button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 38px;
+  padding: 8px 12px;
+  border: 1px solid #d5deeb;
+  border-radius: 7px;
+  color: #284585;
+  background: #fff;
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.tahunan-preview-toolbar button:hover:not(:disabled) {
+  background: #edf3ff;
+}
+
+.tahunan-preview-toolbar button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.tahunan-preview-toolbar button span {
+  font-size: 20px;
+  line-height: 1;
+}
+
+.tahunan-page .tahunan-preview-toolbar p {
+  margin: 0;
+  color: #52627e;
+  font-size: 13px;
+  text-align: center;
+}
+
+/* GAMBAR HALAMAN */
+
+.tahunan-preview-paper {
+  position: relative;
+  min-height: 260px;
+  padding: 24px;
+  background: #e9edf3;
+}
+
+.tahunan-page-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0 auto;
+  background: #fff;
+  box-shadow: 0 3px 14px rgb(0 0 0 / 10%);
+}
+
+.tahunan-page-image.is-hidden {
+  display: none;
+}
+
+.tahunan-page .tahunan-image-notice,
+.tahunan-page .tahunan-preview-notice {
+  margin: 0;
+  padding: 40px 20px;
+  color: #52627e;
+  font-size: 14px;
+  line-height: 1.7;
+  text-align: center;
+}
+
+.tahunan-page .tahunan-preview-error {
+  margin: 0;
+  padding: 28px 24px;
+  color: #9b3434;
+  font-size: 14px;
+  line-height: 1.7;
+  text-align: center;
+}
+
+.tahunan-page .tahunan-preview-caption {
+  margin: 0;
+  padding: 14px 20px;
+  border-top: 1px solid #e5eaf1;
+  color: #6b7280;
+  font-size: 12px;
+  line-height: 1.6;
+  text-align: center;
+}
+
+/* FOKUS TOMBOL */
+
+.tahunan-button:focus-visible,
+.tahunan-view:focus-visible,
+.tahunan-close:focus-visible,
+.tahunan-preview-toolbar button:focus-visible {
+  outline: 3px solid #8fc640;
+  outline-offset: 3px;
+}
+
+/* TABLET */
+
+@media (max-width: 991px) {
+  .tahunan-document {
+    flex-wrap: wrap;
+  }
+
+  .tahunan-view {
+    margin-left: 98px;
+  }
+}
+
+/* HANDPHONE */
+
+@media (max-width: 575px) {
+  .tahunan-page {
+    padding: 24px 5% 60px;
+  }
+
+  .tahunan-page .tahunan-title {
+    font-size: 22px;
+  }
+
+  .tahunan-page .tahunan-description {
+    margin-top: 24px;
+    font-size: 14px;
+    text-align: left;
+  }
+
+  .tahunan-filter {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+    margin-top: 26px;
+  }
+
+  .tahunan-filter select,
+  .tahunan-button {
+    width: 100%;
+  }
+
+  .tahunan-filter select {
+    font-size: 16px;
+  }
+
+  .tahunan-document {
+    align-items: flex-start;
+    gap: 15px;
+    padding: 20px;
+  }
+
+  .tahunan-document-icon {
+    width: 56px;
+    height: 70px;
+  }
+
+  .tahunan-document-icon svg {
+    width: 26px;
+    height: 26px;
+  }
+
+  .tahunan-page .tahunan-document-info h2 {
+    font-size: 16px;
+  }
+
+  .tahunan-page .tahunan-document-info p {
+    font-size: 12px;
+  }
+
+  .tahunan-view {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .tahunan-preview-heading {
+    align-items: flex-start;
+    gap: 12px;
+    padding: 18px 16px;
+  }
+
+  .tahunan-page .tahunan-preview-heading h2 {
+    font-size: 15px;
+  }
+
+  .tahunan-close {
+    padding: 6px 9px;
+  }
+
+  .tahunan-preview-toolbar {
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 12px;
+  }
+
+  .tahunan-page .tahunan-preview-toolbar p {
+    order: -1;
+    width: 100%;
+  }
+
+  .tahunan-preview-toolbar button {
+    flex: 1;
+  }
+
+  .tahunan-preview-paper {
+    min-height: 180px;
+    padding: 10px;
+  }
+}
+
+/* PENGURANGAN ANIMASI */
+
+@media (prefers-reduced-motion: reduce) {
+  .tahunan-button,
+  .tahunan-view {
+    transition: none;
+  }
+}

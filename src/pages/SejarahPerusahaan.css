@@ -1,0 +1,107 @@
+/* HALAMAN SEJARAH PERUSAHAAN */
+.sejarah-page {
+  width: 100%;
+  padding: 22px 5.6% 80px;
+  background: transparent;
+  color: #111;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Judul */
+.sejarah-page .history-title {
+  margin: 0 0 18px;
+  padding-bottom: 12px;
+  border-bottom: 4px solid #87bd3f;
+  color: #173c87;
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+/* Susunan teks dan foto */
+.sejarah-page .history-top {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+  align-items: start;
+  gap: 32px;
+}
+
+/* Paragraf */
+.sejarah-page .history-copy p,
+.sejarah-page .history-bottom p {
+  margin: 0 0 20px;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.55;
+}
+
+.sejarah-page .history-copy strong,
+.sejarah-page .history-bottom strong {
+  font-weight: 700;
+}
+
+.sejarah-page .history-copy p:last-child {
+  margin-bottom: 0;
+}
+
+/* Area foto perusahaan */
+.sejarah-page .company-photo {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  background-color: #d9d9d9;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+/* Teks bagian bawah */
+.sejarah-page .history-bottom {
+  margin-top: 20px;
+}
+
+.sejarah-page .history-bottom p:last-child {
+  margin-bottom: 0;
+}
+
+/* Layar maksimal 991.98px */
+@media (max-width: 991.98px) {
+  .sejarah-page {
+    padding: 24px 5% 60px;
+  }
+
+  .sejarah-page .history-top {
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+    gap: 24px;
+  }
+
+  .sejarah-page .history-copy p,
+  .sejarah-page .history-bottom p {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+}
+
+/* Layar ponsel */
+@media (max-width: 575.98px) {
+  .sejarah-page {
+    padding: 24px 5% 45px;
+  }
+
+  .sejarah-page .history-title {
+    font-size: 22px;
+  }
+
+  .sejarah-page .history-top {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .sejarah-page .history-copy p,
+  .sejarah-page .history-bottom p {
+    font-size: 13px;
+  }
+
+  .sejarah-page .history-bottom {
+    margin-top: 24px;
+  }
+}

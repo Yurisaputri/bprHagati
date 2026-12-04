@@ -1,0 +1,267 @@
+/* TOMBOL AKUN DI NAVBAR */
+
+.hagati-header-login .nav-akun-area {
+  position: relative;
+}
+
+.hagati-header-login .nav-akun-button {
+  gap: 8px;
+  max-width: 205px;
+  cursor: pointer;
+}
+
+.hagati-header-login .nav-akun-avatar {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  color: #284585;
+  background: #fff;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.hagati-header-login .nav-akun-username {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* PANEL DROPDOWN */
+
+.hagati-header-login .nav-akun-panel {
+  position: absolute;
+  top: calc(100% + 12px);
+  right: 0;
+  z-index: 1100;
+  box-sizing: border-box;
+  width: 260px;
+  max-width: calc(100vw - 32px);
+  padding: 8px 14px;
+  border: 1px solid #edf0f5;
+  border-radius: 14px;
+  color: #252b3a;
+  background: #fff;
+  box-shadow: 0 12px 30px rgb(26 52 97 / 14%);
+  text-align: left;
+}
+
+/* IDENTITAS PENGGUNA */
+
+.hagati-header-login .nav-akun-identitas {
+  padding: 12px 10px 16px;
+  border-bottom: 1px solid #edf0f5;
+}
+
+.hagati-header-login .nav-akun-identitas p {
+  margin: 0 0 4px;
+  color: #8a8f9b;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.hagati-header-login .nav-akun-identitas strong {
+  display: block;
+  color: #17213a;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+/* AKUN SAYA DAN PENGAJUAN SAYA */
+
+.hagati-header-login .nav-akun-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 10px 0;
+}
+
+.hagati-header-login .nav-akun-menu-item,
+.hagati-header-login .nav-akun-keluar {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 43px;
+  padding: 10px;
+  border: 0;
+  border-radius: 7px;
+  background: transparent;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.5;
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.hagati-header-login .nav-akun-menu-item {
+  color: #252b3a;
+}
+
+.hagati-header-login .nav-akun-menu-item svg,
+.hagati-header-login .nav-akun-keluar svg {
+  flex-shrink: 0;
+}
+
+.hagati-header-login .nav-akun-menu-item:hover {
+  color: #284585;
+  background: #f0f4fb;
+  text-decoration: none;
+}
+
+/* KELUAR */
+
+.hagati-header-login .nav-akun-bawah {
+  padding: 7px 0 4px;
+  border-top: 1px solid #edf0f5;
+}
+
+.hagati-header-login .nav-akun-keluar {
+  margin: 0;
+  color: #ce5252;
+}
+
+.hagati-header-login .nav-akun-keluar:hover {
+  background: #fff1f1;
+}
+
+.hagati-header-login .nav-akun-keluar:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+.hagati-header-login .nav-akun-menu-item:focus-visible,
+.hagati-header-login .nav-akun-keluar:focus-visible {
+  outline: 3px solid #8fc640;
+  outline-offset: 2px;
+}
+
+.hagati-header-login .nav-akun-error {
+  margin: 8px 10px;
+  color: #b32626;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.hagati-header-login .nav-akun-loading {
+  display: inline-block;
+  padding: 10px 0;
+  color: #687388;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+/* TABLET DAN HP */
+
+@media (max-width: 991.98px) {
+  .hagati-header-login .nav-akun-area {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hagati-header-login .nav-akun-button {
+    width: 100%;
+    max-width: none;
+  }
+
+  .hagati-header-login .nav-akun-panel {
+    position: static;
+    width: 100%;
+    max-width: none;
+    margin-top: 10px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hagati-header-login .nav-akun-menu-item,
+  .hagati-header-login .nav-akun-keluar {
+    transition: none;
+  }
+}
+
+/* FOTO PROFIL NAVBAR */
+.hagati-header-login .nav-akun-avatar {
+  overflow: hidden;
+}
+
+.hagati-header-login .nav-akun-foto {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+/* Wadah foto berbentuk lingkaran sempurna */
+.hagati-header-login .nav-akun-avatar {
+  width: 30px;
+  height: 30px;
+  min-width: 30px;
+  flex: 0 0 30px;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 50%;
+}
+
+/* Foto memenuhi lingkaran tanpa menjadi gepeng */
+.hagati-header-login .nav-akun-foto {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 50%;
+}
+/* Kunci wadah avatar menjadi persegi dan lingkaran */
+.hagati-header-login .nav-akun-button .nav-akun-avatar {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+
+  width: 30px !important;
+  height: 30px !important;
+  min-width: 30px !important;
+  max-width: 30px !important;
+  min-height: 30px !important;
+  max-height: 30px !important;
+
+  flex: 0 0 30px !important;
+  aspect-ratio: 1 / 1;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  border-radius: 50% !important;
+  clip-path: circle(50% at 50% 50%);
+  overflow: hidden !important;
+}
+
+/* Foto mengikuti ukuran wadah */
+.hagati-header-login .nav-akun-button .nav-akun-avatar img {
+  display: block !important;
+
+  width: 100% !important;
+  height: 100% !important;
+  min-width: 0 !important;
+  max-width: none !important;
+  min-height: 0 !important;
+  max-height: none !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  object-fit: cover !important;
+  object-position: center !important;
+
+  border-radius: 50% !important;
+  clip-path: circle(50% at 50% 50%);
+}

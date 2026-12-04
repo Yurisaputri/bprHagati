@@ -1,0 +1,612 @@
+/* LAYOUT UTAMA */
+
+.bantuan-layout {
+  --bantuan-biru: #284585;
+  --bantuan-hijau: #087346;
+
+  display: grid;
+  grid-template-columns: 190px minmax(0, 1fr);
+  min-height: calc(100svh - 86px);
+
+  color: #101010;
+  background: #fff9f2;
+  font-family: "Poppins", Arial, sans-serif;
+}
+
+.bantuan-layout,
+.bantuan-layout * {
+  box-sizing: border-box;
+}
+
+/* SIDEBAR */
+
+.bantuan-layout .bantuan-sidebar {
+  padding: 18px 13px;
+
+  background-color: #97c34d;
+  background-image: url("/asset/sidebarLogin.png");
+  background-position: center bottom;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.bantuan-layout .bantuan-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.bantuan-layout .bantuan-menu-item {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+
+  width: 100%;
+  min-height: 36px;
+  padding: 7px 10px;
+
+  border: 0;
+  border-radius: 6px;
+
+  color: #fff;
+  background: transparent;
+
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.5;
+
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.bantuan-layout .bantuan-menu-item > i {
+  flex-shrink: 0;
+  font-size: 19px;
+}
+
+.bantuan-layout .bantuan-menu-item:hover {
+  color: #fff;
+  background: rgb(40 69 133 / 15%);
+}
+
+.bantuan-layout .bantuan-menu-item.is-active {
+  color: #fff;
+  font-weight: 700;
+}
+
+.bantuan-layout .bantuan-menu-item:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+.bantuan-layout .bantuan-menu-garis {
+  height: 1px;
+  margin: 20px 0 12px;
+  background: rgb(255 255 255 / 75%);
+}
+
+/* AREA KONTEN */
+
+.bantuan-layout .bantuan-main {
+  min-width: 0;
+  padding: 26px 4% 58px;
+}
+
+.bantuan-layout .bantuan-container {
+  width: 100%;
+  max-width: 1150px;
+  margin: 0 auto;
+}
+
+.bantuan-layout .bantuan-heading {
+  margin-bottom: 27px;
+}
+
+.bantuan-layout .bantuan-heading h1 {
+  margin: 0;
+
+  color: var(--bantuan-biru);
+  font-size: 27px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.bantuan-layout .bantuan-heading p {
+  margin: 1px 0 0;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* BANNER ADA PERTANYAAN */
+
+/*
+  Gambar digunakan sebagai background seluruh banner.
+  Teks tetap dibuat melalui JSX.
+*/
+
+.bantuan-layout .bantuan-banner {
+  display: flex;
+  align-items: center;
+
+  min-height: 114px;
+  padding: 17px 35px;
+  border-radius: 9px;
+
+  color: var(--bantuan-hijau);
+
+  background-color: #dff9c5;
+  background-image: url("/asset/cshijau.png");
+  background-position: right center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.bantuan-layout .bantuan-banner-teks {
+  width: 100%;
+  padding-right: 125px;
+}
+
+.bantuan-layout .bantuan-banner h2 {
+  margin: 0 0 5px;
+
+  color: inherit;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.bantuan-layout .bantuan-banner p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+/* TOMBOL HUBUNGI KAMI */
+
+.bantuan-layout .bantuan-hubungi {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  width: 298px;
+  max-width: 100%;
+  min-height: 77px;
+  margin: 18px 0;
+  padding: 7px 14px;
+
+  border: 1px solid #37894c;
+  border-radius: 8px;
+
+  color: var(--bantuan-hijau);
+  background: #dff9c5;
+  text-decoration: none;
+}
+
+.bantuan-layout .bantuan-hubungi-ikon {
+  flex-shrink: 0;
+  font-size: 49px;
+  line-height: 1;
+}
+
+.bantuan-layout .bantuan-hubungi h2 {
+  margin: 0;
+
+  color: inherit;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.bantuan-layout .bantuan-hubungi p {
+  margin: 0;
+  color: #101010;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.bantuan-layout .bantuan-hubungi-panah {
+  position: absolute;
+  top: 5px;
+  right: 12px;
+  font-size: 18px;
+  line-height: 1;
+}
+
+.bantuan-layout .bantuan-hubungi:hover {
+  color: var(--bantuan-hijau);
+  box-shadow: 0 3px 12px rgb(8 115 70 / 15%);
+}
+
+/* GRID FAQ DAN KONTAK */
+
+.bantuan-layout .bantuan-grid {
+  display: grid;
+  grid-template-columns:
+    minmax(0, 1.52fr)
+    minmax(0, 1fr);
+  align-items: start;
+  gap: 12px;
+}
+
+.bantuan-layout .bantuan-faq,
+.bantuan-layout .bantuan-kontak {
+  min-width: 0;
+  overflow: hidden;
+
+  border: 1px solid #5278bd;
+  border-radius: 8px;
+}
+
+/* FAQ */
+
+.bantuan-layout .bantuan-faq {
+  background: #fff;
+}
+
+.bantuan-layout .bantuan-faq-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+
+  min-height: 55px;
+  padding: 11px 19px;
+
+  color: var(--bantuan-biru);
+  background: #dff0f1;
+}
+
+.bantuan-layout .bantuan-faq-header > i {
+  flex-shrink: 0;
+  font-size: 30px;
+  line-height: 1;
+}
+
+.bantuan-layout .bantuan-faq-header h2 {
+  margin: 0;
+
+  color: inherit;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.bantuan-layout .bantuan-faq-item {
+  border-top: 1px solid #5278bd;
+}
+
+.bantuan-layout .bantuan-faq-item h3 {
+  margin: 0;
+  font: inherit;
+}
+
+.bantuan-layout .bantuan-faq-tombol {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+
+  width: 100%;
+  min-height: 31px;
+  padding: 6px 9px;
+
+  border: 0;
+  color: #101010;
+  background: #fff;
+
+  font: inherit;
+  font-size: 12px;
+  line-height: 1.6;
+  text-align: left;
+  cursor: pointer;
+}
+
+.bantuan-layout .bantuan-faq-tombol > i {
+  flex-shrink: 0;
+  font-size: 14px;
+}
+
+.bantuan-layout .bantuan-faq-tombol:hover {
+  background: #f3f9fa;
+}
+
+.bantuan-layout .bantuan-faq-tombol[aria-expanded="true"] {
+  color: var(--bantuan-biru);
+  font-weight: 600;
+}
+
+.bantuan-layout .bantuan-faq-jawaban {
+  padding: 5px 14px 16px;
+}
+
+.bantuan-layout .bantuan-faq-jawaban[hidden] {
+  display: none;
+}
+
+.bantuan-layout .bantuan-faq-jawaban p {
+  margin: 0;
+
+  color: #354656;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.85;
+}
+
+/* KARTU BUTUH BANTUAN LEBIH LANJUT */
+
+/*
+  Background seluruh kartu menggunakan csbiru.png.
+*/
+
+.bantuan-layout .bantuan-kontak {
+  min-height: 314px;
+  padding: 11px 20px 12px 35px;
+
+  background-color: #dff0f1;
+  background-image: url("/asset/csbiru.png");
+  background-position: right bottom;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.bantuan-layout .bantuan-kontak-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.bantuan-layout .bantuan-kontak-header > i,
+.bantuan-layout .bantuan-kontak-item > i {
+  flex-shrink: 0;
+  color: var(--bantuan-biru);
+  font-size: 20px;
+  line-height: 1.4;
+}
+
+.bantuan-layout .bantuan-kontak-header h2 {
+  margin: 0;
+
+  color: var(--bantuan-biru);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.bantuan-layout .bantuan-kontak-header p {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.bantuan-layout .bantuan-kontak-daftar {
+  margin: 8px 0 0;
+}
+
+.bantuan-layout .bantuan-kontak-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.bantuan-layout .bantuan-kontak-item > div {
+  min-width: 0;
+}
+
+.bantuan-layout .bantuan-kontak-item dt {
+  margin: 0;
+
+  color: var(--bantuan-biru);
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.bantuan-layout .bantuan-kontak-item dd {
+  margin: 2px 0 0;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.bantuan-layout .bantuan-kontak-item a {
+  color: inherit;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.bantuan-layout .bantuan-kontak-item a:hover {
+  text-decoration: underline;
+}
+
+.bantuan-layout .bantuan-kontak-item small {
+  display: block;
+  margin-top: 3px;
+  font-size: 10.5px;
+}
+
+/* Beri ruang untuk ilustrasi CS di kanan bawah. */
+
+.bantuan-layout .bantuan-alamat {
+  padding-right: 95px;
+}
+
+/* CATATAN BAWAH */
+
+.bantuan-layout .bantuan-catatan {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+
+  width: fit-content;
+  max-width: 100%;
+  margin: 24px 0 0;
+  padding: 6px 17px;
+
+  border: 1px solid #ff4b45;
+  border-radius: 4px;
+
+  color: #101010;
+  background: #ffc9c1;
+
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.bantuan-layout .bantuan-catatan > i {
+  flex-shrink: 0;
+  color: #f22;
+  font-size: 16px;
+}
+
+/* PESAN ERROR */
+
+.bantuan-layout .bantuan-error {
+  margin: 0 0 16px;
+  padding: 12px;
+
+  border: 1px solid #eed0d0;
+  border-radius: 6px;
+
+  color: #a52d2d;
+  background: #fff1f1;
+  font-size: 13px;
+}
+
+/* AKSES KEYBOARD */
+
+.bantuan-layout a:focus-visible,
+.bantuan-layout button:focus-visible {
+  outline: 3px solid var(--bantuan-biru);
+  outline-offset: -3px;
+}
+
+/* LAYAR BESAR */
+
+@media (min-width: 1400px) {
+  .bantuan-layout {
+    grid-template-columns: 230px minmax(0, 1fr);
+  }
+}
+
+/* TABLET */
+
+@media (max-width: 1100px) {
+  .bantuan-layout .bantuan-main {
+    padding-right: 25px;
+    padding-left: 25px;
+  }
+
+  .bantuan-layout .bantuan-kontak {
+    padding-right: 15px;
+    padding-left: 15px;
+  }
+
+  .bantuan-layout .bantuan-kontak-header h2 {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 900px) {
+  .bantuan-layout .bantuan-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .bantuan-layout .bantuan-kontak {
+    padding: 18px 22px;
+  }
+
+  .bantuan-layout .bantuan-alamat {
+    max-width: 400px;
+    padding-right: 100px;
+  }
+}
+
+/* HP */
+
+@media (max-width: 767.98px) {
+  .bantuan-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .bantuan-layout .bantuan-sidebar {
+    padding: 10px 16px;
+  }
+
+  .bantuan-layout .bantuan-menu {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 4px;
+  }
+
+  .bantuan-layout .bantuan-menu-garis {
+    display: none;
+  }
+
+  .bantuan-layout .bantuan-main {
+    padding: 24px 16px 40px;
+  }
+
+  .bantuan-layout .bantuan-heading {
+    margin-bottom: 20px;
+  }
+
+  .bantuan-layout .bantuan-banner {
+    padding: 18px;
+  }
+
+  .bantuan-layout .bantuan-banner-teks {
+    padding-right: 80px;
+  }
+
+  .bantuan-layout .bantuan-banner h2 {
+    font-size: 17px;
+  }
+
+  .bantuan-layout .bantuan-banner p {
+    font-size: 12px;
+  }
+
+  .bantuan-layout .bantuan-faq-header {
+    gap: 10px;
+    padding: 12px;
+  }
+
+  .bantuan-layout .bantuan-faq-header h2 {
+    font-size: 14px;
+  }
+
+  .bantuan-layout .bantuan-faq-tombol {
+    padding: 9px 10px;
+  }
+
+  .bantuan-layout .bantuan-kontak {
+    padding: 16px;
+  }
+}
+/* Background dan tulisan jawaban FAQ */
+.bantuan-layout .bantuan-faq-jawaban {
+  padding: 12px 14px;
+  background-color: #eeeeee;
+}
+
+.bantuan-layout .bantuan-faq-jawaban p {
+  margin: 0;
+  color: #354656;
+  font-family: "Poppins", Arial, sans-serif;
+  font-size: 8px;
+  font-weight: 400;
+  line-height: 1.8;
+}
+
+/* Background pertanyaan tetap putih */
+.bantuan-layout .bantuan-faq-tombol,
+.bantuan-layout .bantuan-faq-tombol:hover {
+  background-color: #ffffff;
+}
+/* Tulisan jawaban FAQ rata kanan-kiri */
+.bantuan-layout .bantuan-faq-jawaban p {
+  text-align: justify;
+}

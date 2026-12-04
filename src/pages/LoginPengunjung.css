@@ -1,0 +1,498 @@
+/* HALAMAN LOGIN PENGUNJUNG HAGATI */
+
+.pengunjung-login-page {
+  --login-biru: #284585;
+  --login-hijau: #087445;
+  --login-krem: #fff9f2;
+
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-height: calc(100vh - 86px);
+  min-height: calc(100svh - 86px);
+  overflow: hidden;
+  padding: 56px 0;
+
+  background-color: #8ac9ef;
+  background-image: url("/asset/Karawang.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+
+  color: #111;
+  font-family: "Poppins", Arial, sans-serif;
+}
+
+.pengunjung-login-page,
+.pengunjung-login-page * {
+  box-sizing: border-box;
+}
+
+/* ORNAMEN SEMENTARA KIRI BAWAH */
+
+.pengunjung-login-ornamen {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  z-index: -1;
+  width: min(3000px, 70vw);
+  height: 800px;
+  background-image: url("/asset/bingkai.png");
+  background-position: left bottom;
+  background-repeat: no-repeat;
+  background-size: contain;
+  pointer-events: none;
+}
+
+/* POSISI DAN BINGKAI KARTU */
+
+.pengunjung-login-layout {
+  width: 88%;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.pengunjung-login-card {
+  position: relative;
+  isolation: isolate;
+  width: 465px;
+  max-width: 100%;
+  margin-left: auto;
+  padding: 30px 32px 22px;
+  overflow: hidden;
+  border-radius: 16px;
+  background: var(--login-krem);
+  box-shadow: 0 15px 40px rgb(21 57 102 / 16%);
+}
+
+/* BATIK DI KANAN ATAS KARTU */
+
+.pengunjung-login-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  z-index: -1;
+  width: 175px;
+  height: 175px;
+  background-image: url("/asset/batik1.png");
+  background-position: right top;
+  background-repeat: no-repeat;
+  background-size: contain;
+  pointer-events: none;
+}
+
+.pengunjung-login-logo {
+  display: block;
+  width: 235px;
+  max-width: 100%;
+  height: auto;
+  margin-bottom: 26px;
+  object-fit: contain;
+  object-position: left center;
+}
+
+.pengunjung-login-page .pengunjung-login-intro {
+  max-width: 350px;
+  margin: 0 0 16px;
+  color: #111;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+/* FORM */
+
+.pengunjung-login-field {
+  margin-bottom: 18px;
+}
+
+.pengunjung-login-field > label {
+  display: block;
+  margin-bottom: 5px;
+  color: var(--login-hijau);
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.pengunjung-login-input {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 46px;
+  padding: 0 12px;
+  border: 1px solid var(--login-biru);
+  border-radius: 9px;
+  background: #fff;
+}
+
+.pengunjung-login-input > svg {
+  flex-shrink: 0;
+  color: var(--login-biru);
+}
+
+.pengunjung-login-input input {
+  display: block;
+  flex: 1;
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  padding: 9px 0;
+  border: 0;
+  outline: none;
+  color: #222;
+  background: transparent;
+  font: inherit;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.pengunjung-login-input input::placeholder {
+  color: #91919b;
+  opacity: 1;
+}
+
+.pengunjung-login-input:focus-within {
+  border-color: #284585;
+  box-shadow: 0 0 0 3px rgb(40 69 133 / 13%);
+}
+
+.pengunjung-login-eye {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 32px;
+  height: 36px;
+  padding: 0;
+  border: 0;
+  border-radius: 5px;
+  color: var(--login-biru);
+  background: transparent;
+  cursor: pointer;
+}
+
+.pengunjung-login-eye:hover {
+  background: #edf3ff;
+}
+
+/* INGAT SAYA DAN LUPA KATA SANDI */
+
+.pengunjung-login-options {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin: -2px 0 22px;
+}
+
+.pengunjung-login-remember {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--login-biru);
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.pengunjung-login-remember input {
+  flex-shrink: 0;
+  width: 17px;
+  height: 17px;
+  margin: 0;
+  accent-color: var(--login-biru);
+  cursor: pointer;
+}
+
+.pengunjung-login-forgot {
+  padding: 4px 0;
+  border: 0;
+  color: var(--login-biru);
+  background: transparent;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 500;
+  text-align: right;
+  cursor: pointer;
+}
+
+.pengunjung-login-forgot:hover {
+  color: var(--login-hijau);
+}
+
+/* TOMBOL MASUK DAN DAFTAR */
+
+.pengunjung-login-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 240px;
+  max-width: 100%;
+  min-height: 42px;
+  margin: 0 auto;
+  padding: 8px 18px;
+  border: 1px solid var(--login-biru);
+  border-radius: 5px;
+  color: #fff;
+  background: var(--login-biru);
+  font: inherit;
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.3;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.pengunjung-login-button:hover {
+  border-color: #1d3467;
+  background: #1d3467;
+  box-shadow: 0 5px 12px rgb(40 69 133 / 16%);
+}
+
+.pengunjung-login-page .pengunjung-login-register-copy {
+  margin: 12px 0;
+  color: #111;
+  font-size: 12px;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.pengunjung-login-register-copy button {
+  padding: 0;
+  border: 0;
+  color: #d42c29;
+  background: transparent;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.pengunjung-login-register-copy button:hover {
+  text-decoration: underline;
+}
+
+/* PESAN TAMPILAN SEMENTARA */
+
+.pengunjung-login-page .pengunjung-login-notice {
+  margin: 0 0 18px;
+  padding: 12px 14px;
+  border: 1px solid #cbd9ef;
+  border-radius: 8px;
+  color: #284585;
+  background: #edf3ff;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* KETERANGAN DI BAWAH KARTU */
+
+.pengunjung-login-security {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  margin: 26px 10px 0;
+  padding-top: 17px;
+  border-top: 1px solid #a4a89d;
+  color: #78816e;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.pengunjung-login-security svg {
+  flex-shrink: 0;
+}
+
+/* JUDUL UNTUK PEMBACA LAYAR */
+
+.pengunjung-login-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* FOKUS */
+
+.pengunjung-login-page button:focus-visible,
+.pengunjung-login-remember input:focus-visible {
+  outline: 3px solid #8fc640;
+  outline-offset: 3px;
+}
+
+/* TABLET */
+
+@media (max-width: 991.98px) {
+  .pengunjung-login-page {
+    min-height: calc(100vh - 76px);
+    min-height: calc(100svh - 76px);
+    padding: 40px 0;
+  }
+
+  .pengunjung-login-layout {
+    width: 90%;
+  }
+
+  .pengunjung-login-card {
+    width: 440px;
+  }
+}
+
+/* HANDPHONE */
+
+@media (max-width: 575.98px) {
+  .pengunjung-login-page {
+    align-items: center;
+    padding: 28px 0;
+  }
+
+  .pengunjung-login-layout {
+    width: 90%;
+  }
+
+  .pengunjung-login-card {
+    width: 100%;
+    margin: 0 auto;
+    padding: 26px 22px 22px;
+    border-radius: 16px;
+  }
+
+  .pengunjung-login-card::before {
+    width: 130px;
+    height: 130px;
+  }
+
+  .pengunjung-login-logo {
+    width: 220px;
+    margin-bottom: 24px;
+  }
+
+  .pengunjung-login-page .pengunjung-login-intro {
+    font-size: 13px;
+  }
+
+  .pengunjung-login-field > label {
+    font-size: 16px;
+  }
+
+  .pengunjung-login-input {
+    gap: 9px;
+    padding-right: 9px;
+    padding-left: 10px;
+  }
+
+  .pengunjung-login-options {
+    gap: 10px;
+  }
+
+  .pengunjung-login-remember,
+  .pengunjung-login-forgot {
+    font-size: 11px;
+  }
+
+  .pengunjung-login-button {
+    width: 100%;
+    min-height: 44px;
+    font-size: 17px;
+  }
+
+  .pengunjung-login-security {
+    margin-right: 0;
+    margin-left: 0;
+    font-size: 11px;
+  }
+
+  .pengunjung-login-ornamen {
+  bottom: 0;
+  left: 0;
+  width: 75vw;
+  height: 220px;
+}
+}
+
+/* PENGURANGAN ANIMASI */
+
+@media (prefers-reduced-motion: reduce) {
+  .pengunjung-login-button {
+    transition: none;
+  }
+}
+
+/* KARTU LOGIN RINGKAS UNTUK LAPTOP */
+@media (min-width: 768px) {
+  .pengunjung-login-page {
+    padding: 16px 0;
+  }
+
+  .pengunjung-login-card {
+    width: 410px;
+    padding: 20px 26px 16px;
+  }
+
+  .pengunjung-login-card::before {
+    width: 135px;
+    height: 135px;
+  }
+
+  .pengunjung-login-logo {
+    width: 200px;
+    margin-bottom: 16px;
+  }
+
+  .pengunjung-login-intro {
+    margin-bottom: 12px;
+    font-size: 13px;
+    line-height: 1.5;
+  }
+
+  .pengunjung-login-field {
+    margin-bottom: 12px;
+  }
+
+  .pengunjung-login-field label {
+    margin-bottom: 4px;
+    font-size: 15px;
+  }
+
+  .pengunjung-login-input {
+    min-height: 40px;
+  }
+
+  .pengunjung-login-input input {
+    min-height: 38px;
+    padding: 6px 0;
+    font-size: 14px;
+  }
+
+  .pengunjung-login-options {
+    margin: 0 0 14px;
+  }
+
+  .pengunjung-login-button {
+    min-height: 38px;
+    padding: 6px 16px;
+    font-size: 17px;
+  }
+
+  .pengunjung-login-register-copy {
+    margin: 9px 0;
+    font-size: 11px;
+  }
+
+  .pengunjung-login-security {
+    margin-top: 16px;
+    padding-top: 12px;
+    font-size: 11px;
+  }
+}

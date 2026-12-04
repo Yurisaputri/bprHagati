@@ -1,0 +1,54 @@
+/* HALAMAN QUALITY MANAGEMENT */
+.quality-page {
+  width: 100%;
+  padding: 22px 5.6% 100px;
+  background: transparent;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Judul dan garis hijau */
+.quality-page .quality-title {
+  margin: 0 0 50px;
+  padding-bottom: 12px;
+  border-bottom: 4px solid #87bd3f;
+  color: #173c87;
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+/* Dua kotak tersusun vertikal */
+.quality-page .quality-list {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 50px;
+}
+
+/* Area gambar atau dokumen sementara */
+.quality-page .quality-placeholder {
+  width: 47%;
+  aspect-ratio: 254 / 360;
+  flex-shrink: 0;
+  background-color: #d9d9d9;
+}
+
+/* Layar ponsel */
+@media (max-width: 575.98px) {
+  .quality-page {
+    padding: 24px 5% 45px;
+  }
+
+  .quality-page .quality-title {
+    margin-bottom: 24px;
+    font-size: 22px;
+  }
+
+  .quality-page .quality-list {
+    gap: 24px;
+  }
+
+  .quality-page .quality-placeholder {
+    width: 100%;
+  }
+}
