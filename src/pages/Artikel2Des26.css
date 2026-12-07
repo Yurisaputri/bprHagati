@@ -1,0 +1,80 @@
+.artikel-2des26,
+.artikel-2des26 * {
+  box-sizing: border-box;
+}
+
+.artikel-2des26 {
+  --lebar-isi-artikel: min(89%, 1120px);
+
+  width: min(89%, 1280px);
+  margin-inline: auto;
+  padding-block: clamp(20px, 2.5vw, 36px) clamp(32px, 5vw, 72px);
+  color: #111;
+  font-family: 'Poppins', sans-serif;
+}
+
+.artikel-2des26 .artikel-2des26-rubrik {
+  margin: 0;
+  padding-bottom: clamp(8px, 1.2vw, 16px);
+  border-bottom: 3px solid #8cc63f;
+  color: #233f85;
+  font-size: clamp(17px, 2.2vw, 30px);
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.artikel-2des26 .artikel-2des26-judul {
+  max-width: min(82%, 1000px);
+  margin: clamp(12px, 1.8vw, 26px) auto clamp(14px, 1.8vw, 26px);
+  color: #111;
+  font-size: clamp(19px, 2.25vw, 32px);
+  font-weight: 800;
+  line-height: 1.4;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.artikel-2des26 .artikel-2des26-foto {
+  display: block;
+  width: var(--lebar-isi-artikel);
+  height: auto;
+  margin-inline: auto;
+}
+
+.artikel-2des26 .artikel-2des26-teks {
+  width: var(--lebar-isi-artikel);
+  margin: clamp(26px, 4.3vw, 58px) auto 0;
+  font-size: clamp(14px, 1.68vw, 22px);
+  line-height: 1.5;
+  text-align: justify;
+}
+
+.artikel-2des26 .artikel-2des26-teks > .artikel-2des26-foto {
+  width: 100%;
+}
+
+.artikel-2des26 .artikel-2des26-teks p {
+  margin: 0;
+}
+
+.artikel-2des26 .artikel-2des26-teks p + p {
+  margin-top: clamp(16px, 2.5vw, 34px);
+}
+
+@media (max-width: 600px) {
+  .artikel-2des26 {
+    --lebar-isi-artikel: 100%;
+
+    width: 90%;
+  }
+
+  .artikel-2des26 .artikel-2des26-judul {
+    max-width: 100%;
+  }
+
+  .artikel-2des26 .artikel-2des26-teks {
+    font-size: 15px;
+    line-height: 1.65;
+    text-align: left;
+  }
+}

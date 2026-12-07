@@ -17,6 +17,7 @@ function ArtikelBerita2() {
           className="artikel-berita-2-photo"
           src="/asset/berita2.webp"
           alt="Dokumentasi berita perubahan nama perseroan BPR Hagati"
+          style={{ width: '100%', height: 'auto' }}
         />
 
         <p className="artikel-berita-2-text">

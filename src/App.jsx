@@ -21,6 +21,10 @@ import QualityManagement from './pages/QualityManagement.jsx'
 import PiagamAuditInternal from './pages/PiagamAuditInternal.jsx'
 import LaporanTahunan from './pages/LaporanTahunan.jsx'
 import Berita from './pages/Berita.jsx'
+import Artikel2Des26 from './pages/Artikel2Des26.jsx'
+import Artikel23Jul26 from './pages/Artikel23Jul26.jsx'
+import Artikel20Jan26 from './pages/Artikel20Jan26.jsx'
+import Artikel2Jan26 from './pages/Artikel2Jan26.jsx'
 import ArtikelBerita from './pages/ArtikelBerita1.jsx'
 import ArtikelBerita2 from './pages/ArtikelBerita2.jsx'
 import ArtikelBerita3 from './pages/ArtikelBerita3.jsx'
@@ -38,12 +42,43 @@ import AdminLogin from './pages/AdminLogin.jsx'
 import AdminDashboard from './pages/AdminDashboard.jsx'
 import SimulasiKredit from './pages/SimulasiKredit.jsx'
 
+function TombolKembaliKeBerita() {
+  return (
+    <nav
+      className="text-center px-3 pb-5"
+      aria-label="Navigasi artikel"
+    >
+      <Link
+        className="btn btn-success rounded-pill px-4 py-2"
+        to="/berita"
+      >
+        <span aria-hidden="true">← </span>
+        Kembali ke Berita dan Informasi
+      </Link>
+    </nav>
+  )
+}
+
 function TampilanWebsite() {
   const { pathname } = useLocation()
 
   const halamanBeranda = pathname === '/'
   const halamanBerita = /^\/berita\/?$/.test(pathname)
-  const pakaiBackgroundHijau = !halamanBeranda && !halamanBerita
+  const halamanArtikel = /^\/berita\/[^/]+\/?$/.test(pathname)
+
+  const halamanArtikel23Jul26 =
+    /^\/berita\/sosialisasi-smks-industri-mandiri\/?$/.test(pathname)
+  const halamanArtikel20Jan26 =
+    /^\/berita\/sosialisasi-smk-teknologi\/?$/.test(pathname)
+  const halamanArtikel2Jan26 =
+    /^\/berita\/sosialisasi-rbb-2026\/?$/.test(pathname)
+
+  const pakaiBackgroundHijau =
+    !halamanBeranda &&
+    !halamanBerita &&
+    !halamanArtikel23Jul26 &&
+    !halamanArtikel20Jan26 &&
+    !halamanArtikel2Jan26
 
   return (
     <>
@@ -87,6 +122,26 @@ function TampilanWebsite() {
           />
 
           <Route path="/berita" element={<Berita />} />
+
+          <Route
+            path="/berita/sosialisasi-smk-texar"
+            element={<Artikel2Des26 />}
+          />
+
+          <Route
+            path="/berita/sosialisasi-smks-industri-mandiri"
+            element={<Artikel23Jul26 />}
+          />
+
+          <Route
+            path="/berita/sosialisasi-smk-teknologi"
+            element={<Artikel20Jan26 />}
+          />
+
+          <Route
+            path="/berita/sosialisasi-rbb-2026"
+            element={<Artikel2Jan26 />}
+          />
 
           <Route
             path="/berita/kerjasama-bank-hagati"
@@ -160,6 +215,8 @@ function TampilanWebsite() {
             }
           />
         </Routes>
+
+        {halamanArtikel && <TombolKembaliKeBerita />}
       </div>
 
       {!halamanBeranda && <Footer />}

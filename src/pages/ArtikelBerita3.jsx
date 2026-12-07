@@ -16,6 +16,7 @@ function ArtikelBerita3() {
           className="artikel-berita-3-photo"
           src="/asset/berita3.webp"
           alt="Dokumentasi berita akuisisi BPR Mitra Telagasari Utama"
+          style={{ width: '100%', height: 'auto' }}
         />
 
         <div className="artikel-berita-3-text">

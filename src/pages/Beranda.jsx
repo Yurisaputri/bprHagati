@@ -1,9 +1,5 @@
-import {
-  useEffect,
-  useLayoutEffect,
-  useRef,
-  useState,
-} from 'react'
+
+import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { daftarBerita } from './Berita.jsx'
 import './Beranda.css'
@@ -152,6 +148,7 @@ function Beranda() {
         style={{ transform: `scale(${skala})` }}
       >
         <div className="beranda-figma">
+
           {/* HERO */}
           <section
             id="beranda"
@@ -380,7 +377,7 @@ function Beranda() {
             </div>
           </section>
 
-          {/* BERITA */}
+          {/* BERITA TERBARU */}
           <section className="beranda-berita" id="berita">
             <img
               className="beranda-batik-berita"
@@ -388,7 +385,6 @@ function Beranda() {
               alt=""
             />
 
-            {/* Padi berada di dalam panel, di belakang kartu */}
             <img
               className="beranda-ornamen beranda-padi-berita-kiri"
               src="/asset/padi4.png"
@@ -417,9 +413,19 @@ function Beranda() {
 
             <div className="beranda-berita-grid">
               {daftarBerita.slice(0, 3).map((berita) => (
-                <article className="beranda-berita-card" key={berita.id}>
+                <article
+                  className="beranda-berita-card"
+                  key={berita.id}
+                >
                   <div className="beranda-berita-media">
-                    <img className="beranda-berita-foto" src={berita.foto} alt="" />
+                    <img
+                      className="beranda-berita-foto"
+                      src={berita.foto}
+                      alt={berita.judul}
+                      onError={(event) => {
+                        event.currentTarget.style.visibility = 'hidden'
+                      }}
+                    />
 
                     <time dateTime={berita.tanggalISO}>
                       {berita.tanggal}
@@ -428,7 +434,9 @@ function Beranda() {
 
                   <h3>{berita.judul}</h3>
 
-                  <Link to={berita.url}>Selengkapnya ›</Link>
+                  <Link to={berita.url || '/berita'}>
+                    Selengkapnya ›
+                  </Link>
                 </article>
               ))}
             </div>

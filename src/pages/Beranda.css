@@ -1,4 +1,7 @@
-/* KANVAS DESAIN */
+
+/* ==============================
+   KANVAS DESAIN
+============================== */
 
 .beranda-viewport {
   position: relative;
@@ -60,7 +63,9 @@
   text-decoration: none;
 }
 
-/* BANNER */
+/* ==============================
+   BANNER
+============================== */
 
 .beranda-banner {
   position: absolute;
@@ -80,7 +85,9 @@
   object-position: center;
 }
 
-/* ORNAMEN */
+/* ==============================
+   ORNAMEN
+============================== */
 
 .beranda-ornamen {
   position: absolute;
@@ -125,7 +132,9 @@
   z-index: 1;
 }
 
-/* PANEL BPR DAN SEJARAH */
+/* ==============================
+   PANEL BPR DAN SEJARAH
+============================== */
 
 .beranda-bpr,
 .beranda-sejarah {
@@ -215,7 +224,9 @@
   z-index: 2;
 }
 
-/* TOMBOL */
+/* ==============================
+   TOMBOL
+============================== */
 
 .beranda-tombol-outline {
   display: inline-flex;
@@ -252,7 +263,9 @@
   transform: scale(0.97);
 }
 
-/* PANEL PRODUK */
+/* ==============================
+   PANEL PRODUK
+============================== */
 
 .beranda-produk {
   position: absolute;
@@ -304,7 +317,9 @@
   font-size: 13px;
 }
 
-/* KARTU PRODUK */
+/* ==============================
+   KARTU PRODUK
+============================== */
 
 .beranda-kartu-produk {
   display: grid;
@@ -429,7 +444,9 @@
   box-shadow: 0 12px 22px rgb(16 65 45 / 20%);
 }
 
-/* STATISTIK */
+/* ==============================
+   STATISTIK
+============================== */
 
 .beranda-statistik {
   position: absolute;
@@ -491,7 +508,9 @@
   object-fit: contain;
 }
 
-/* PANEL BERITA */
+/* ==============================
+   PANEL BERITA TERBARU
+============================== */
 
 .beranda-berita {
   position: absolute;
@@ -519,7 +538,7 @@
   z-index: 1;
 }
 
-/* PADI DI ATAS PANEL PUTIH, DI BELAKANG KARTU */
+/* ORNAMEN PADI BERITA */
 
 .beranda-figma .beranda-padi-berita-kiri,
 .beranda-figma .beranda-padi-berita-kanan {
@@ -540,7 +559,7 @@
   transform: scaleX(-1);
 }
 
-/* JUDUL DAN KARTU BERITA DI DEPAN PADI */
+/* JUDUL BERITA */
 
 .beranda-berita-heading {
   position: relative;
@@ -555,22 +574,40 @@
   margin-bottom: 7px;
   color: #111;
   font-size: 11px;
+  white-space: nowrap;
 }
+
+/* GRID BERITA */
 
 .beranda-berita-grid {
   position: relative;
   z-index: 5;
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-rows: 270px;
+  align-items: stretch;
   gap: 40px;
+  width: 100%;
+  min-width: 0;
+  height: 270px;
 }
 
-.beranda-berita-card {
+/* CARD BERITA */
+
+.beranda-figma .beranda-berita-card {
+  position: relative;
   display: flex;
   flex-direction: column;
   align-items: center;
-  min-height: 270px;
+  box-sizing: border-box;
+  width: 100%;
+  height: 270px;
+  min-height: 0;
+  max-height: 270px;
+  min-width: 0;
   padding: 12px;
+  margin: 0;
+  overflow: hidden;
   border: 1px solid #555;
   border-radius: 14px;
   background: #fff;
@@ -587,69 +624,116 @@
   box-shadow: 0 12px 22px rgb(16 107 66 / 18%);
 }
 
-.beranda-berita-media {
+/* FOTO BERITA - UKURAN SERAGAM */
+
+.beranda-figma .beranda-berita-media {
   position: relative;
-  flex-shrink: 0;
+  display: block;
+  flex: 0 0 134px;
   width: 100%;
+  height: 134px;
+  min-height: 134px;
+  max-height: 134px;
+  overflow: hidden;
+  background: #f0f0f0;
 }
 
-.beranda-berita-foto {
+.beranda-figma .beranda-berita-foto {
+  position: absolute;
+  inset: 0;
   display: block;
   width: 100%;
-  height: auto;
-  aspect-ratio: 2.5 / 1;
+  height: 100%;
+  min-height: 0;
+  max-width: 100%;
+  max-height: 100%;
+  margin: 0;
+  aspect-ratio: auto;
   object-fit: cover;
   object-position: center;
 }
 
-/* Foto kiri */
-.beranda-berita-foto[src="/asset/berita1.webp"] {
+/* PENYESUAIAN POSISI FOTO */
+
+.beranda-berita-foto[src$="2des.jpg"] {
+  object-position: center 40%;
+}
+
+.beranda-berita-foto[src$="23jul.jpeg"] {
+  object-position: center;
+}
+
+.beranda-berita-foto[src$="20jan.jpeg"] {
+  object-position: center 40%;
+}
+
+.beranda-berita-foto[src$="berita1.webp"] {
   object-position: center 30%;
 }
 
-/* Foto tengah */
-.beranda-berita-foto[src="/asset/berita2.webp"] {
+.beranda-berita-foto[src$="berita2.webp"] {
   object-position: center 50%;
 }
 
-/* Foto kanan */
-.beranda-berita-foto[src="/asset/berita3.webp"] {
-  object-position: center 100%;
+.beranda-berita-foto[src$="berita3.webp"] {
+  object-position: center bottom;
 }
+
+/* TANGGAL BERITA */
 
 .beranda-berita-media time {
   position: absolute;
   right: 0;
   bottom: 0;
+  z-index: 2;
   padding: 2px 7px;
   background: #fff;
   color: #111;
   font-size: 10px;
   line-height: 1.35;
+  white-space: nowrap;
 }
 
-.beranda-berita-card h3 {
-  display: grid;
-  flex: 1;
-  place-items: center;
+/* JUDUL CARD BERITA */
+
+.beranda-figma .beranda-berita-card h3 {
+  display: flex;
+  flex: 1 1 auto;
+  align-items: center;
+  justify-content: center;
   width: 100%;
-  margin: 5px 0 7px;
+  min-height: 0;
+  margin: 8px 0;
+  padding: 0 3px;
   color: #111;
   font-size: 14px;
   line-height: 1.4;
   font-weight: 700;
+  text-align: center;
+  overflow-wrap: anywhere;
 }
 
-.beranda-berita-card > a {
+/* TOMBOL SELENGKAPNYA */
+
+.beranda-figma .beranda-berita-card > a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
   margin-top: auto;
   padding: 4px 15px;
   border-radius: 30px;
   color: #fff;
   background: #106b42;
   font-size: 11px;
+  font-weight: 500;
+  line-height: 1.4;
+  white-space: nowrap;
 }
 
-/* FOOTER BERANDA */
+/* ==============================
+   FOOTER BERANDA
+============================== */
 
 .beranda-footer {
   position: absolute;
@@ -792,7 +876,9 @@
   font-size: 11px;
 }
 
-/* HOVER UNTUK PERANGKAT DENGAN MOUSE */
+/* ==============================
+   HOVER UNTUK MOUSE
+============================== */
 
 @media (hover: hover) and (pointer: fine) {
   .beranda-produk-card:hover {
@@ -816,14 +902,16 @@
     transform: translateY(-2px);
   }
 
-  .beranda-berita-card > a:hover {
+  .beranda-figma .beranda-berita-card > a:hover {
     background-color: #084e2f;
     transform: translateY(-2px);
     box-shadow: 0 5px 12px rgb(16 107 66 / 18%);
   }
 }
 
-/* ANIMASI BAGIAN BERANDA SAAT MASUK LAYAR */
+/* ==============================
+   ANIMASI SCROLL BERANDA
+============================== */
 
 .beranda-figma .beranda-reveal {
   opacity: 1;
@@ -838,7 +926,9 @@
   transform: translateY(20px);
 }
 
-/* MENGIKUTI PENGATURAN PENGURANGAN ANIMASI */
+/* ==============================
+   PENGURANGAN ANIMASI
+============================== */
 
 @media (prefers-reduced-motion: reduce) {
   .beranda-produk-card,
@@ -857,7 +947,7 @@
   .beranda-tombol-outline:active,
   .beranda-produk-card > a:hover,
   .beranda-produk-card > a:active,
-  .beranda-berita-card > a:hover,
+  .beranda-figma .beranda-berita-card > a:hover,
   .beranda-berita-card > a:active {
     transform: none;
   }

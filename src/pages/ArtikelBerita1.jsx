@@ -12,10 +12,16 @@ function ArtikelBerita() {
           Kerjasama Bank Hagati dengan PT Bank Nano Syariah
         </h2>
 
-        <div
+        <img
           className="artikel-foto"
-          role="img"
-          aria-label="Area foto kerja sama Bank Hagati dengan PT Bank Nano Syariah"
+          src={`${import.meta.env.BASE_URL}asset/berita1.webp`}
+          alt="Dokumentasi kerja sama Bank Hagati dengan PT Bank Nano Syariah"
+          style={{
+            display: 'block',
+            width: '100%',
+            height: 'auto',
+            aspectRatio: 'auto',
+          }}
         />
 
         <div className="artikel-copy">
@@ -32,7 +38,7 @@ function ArtikelBerita() {
             Kolaborasi ini membuka peluang bagi nasabah Hagati
             untuk mempersiapkan ibadah haji secara lebih
             terencana, efisien, dan terintegrasi dengan sistem
-            pendaftaran haji nasional.
+            pembukaan RTJH.
           </p>
 
           <p>

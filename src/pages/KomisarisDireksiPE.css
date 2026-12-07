@@ -102,3 +102,80 @@
     width: min(140px, 100%);
   }
 }
+h1.hagati-title-line {
+  position: relative;
+  border-bottom: 0;
+}
+
+h1.hagati-title-line::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 89vw;
+  height: 4px;
+  background-color: #8cc63f;
+}
+.pengurus-page .pengurus-title.komisaris-page-title {
+  box-sizing: border-box;
+  width: 89vw;
+  max-width: none;
+  margin-block: 0 24px;
+  margin-inline: calc((100% - 89vw) / 2);
+  padding: 0 0 14px;
+
+  color: #193b80;
+  font-size: clamp(20px, 2vw, 28px);
+  font-weight: 800;
+  line-height: 1.2;
+  text-align: left;
+  text-transform: uppercase;
+
+  border-bottom: 4px solid #8cc63f;
+}
+
+.pengurus-page .pengurus-title.komisaris-page-title::before,
+.pengurus-page .pengurus-title.komisaris-page-title::after {
+  content: none;
+}
+.komisaris-page {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 22px 5.6% 90px;
+  background: transparent;
+  color: #111;
+  font-family: "Poppins", sans-serif;
+}
+
+.komisaris-page > .komisaris-title {
+  margin: 0 0 24px;
+  padding-bottom: 12px;
+  border-bottom: 4px solid #87bd3f;
+  color: #173c87;
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.komisaris-page > .pengurus-page.pengurus-page-content {
+  margin-block-start: 0;
+  padding-block-start: 0;
+  padding-block-end: 0;
+}
+
+@media (max-width: 991.98px) {
+  .komisaris-page {
+    padding: 24px 5% 65px;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .komisaris-page {
+    padding: 24px 5% 45px;
+  }
+
+  .komisaris-page > .komisaris-title {
+    font-size: 22px;
+  }
+}
